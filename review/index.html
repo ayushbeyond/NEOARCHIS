@@ -4,224 +4,283 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Neoarchis — Website review</title>
+<title>Neoarchis website review · Beyond Branding</title>
+<link rel="icon" href="beyond-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'Instrument Serif';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Instrument Serif';font-weight:400;font-style:italic;font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
-@font-face{font-family:'Hanken Grotesk';font-weight:400;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Hanken Grotesk';font-weight:500;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Geist Mono';font-weight:400;font-display:swap;src:url(../assets/fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
-:root{--w:#f4ecdf;--w2:#ebe1d0;--c:#2c1b12;--ac:#9a5524;--cu:#6c3715;--l:rgba(44,27,18,.14);
---d:"Instrument Serif",Georgia,serif;--s:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--m:"Geist Mono",ui-monospace,Menlo,monospace}
+:root{--bg:#fff;--tile:#F5F5F7;--ink:#1D1D1F;--muted:#6E6E73;--red:#D91C2B;--red-h:#B8131F;--tint:rgba(217,28,43,.08);--line:rgba(0,0,0,.08);--r:20px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--w);color:var(--c);font:400 16px/1.55 var(--s);-webkit-font-smoothing:antialiased}
-.wrap{max-width:860px;margin:0 auto;padding:0 22px}
-.k{font:400 11px/1 var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
-h1{font:400 clamp(44px,8vw,76px)/.98 var(--d);letter-spacing:-.01em;margin:18px 0 18px}
-h1 em,h2 em{font-style:italic;color:var(--cu)}
-h2{font:400 clamp(30px,5vw,42px)/1.05 var(--d);margin:10px 0 8px}
-p.lead{font-size:18px;max-width:560px;opacity:.85}
-header{padding:28px 0 46px;border-bottom:1px solid var(--l)}
-.top{display:flex;justify-content:space-between;align-items:center}
-.top img{height:26px;filter:brightness(.2) sepia(1) saturate(2) hue-rotate(-10deg)}
-.steps{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font:400 12px/1.4 var(--m);opacity:.75}
-section{padding:54px 0;border-bottom:1px solid var(--l)}
-.sub{opacity:.75;max-width:600px;margin-bottom:24px}
-/* directions */
-.dirs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.dir{background:#fbf6ee;border:1px solid var(--l);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+.bar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.82);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:flex;align-items:center;gap:9px;font:800 15px/1 Archivo,sans-serif;letter-spacing:.015em;color:var(--ink);text-decoration:none}
+.logo img{width:22px;height:22px}.logo em{font-style:normal;color:var(--red)}
+.prog{font:600 13px/1 Inter;color:var(--muted)}
+.prog b{color:var(--red)}
+.hero{padding:56px 0 40px}
+.tag{display:inline-block;font:600 13px/1 Inter;color:var(--red);background:var(--tint);padding:7px 12px;border-radius:30px}
+h1{font:700 clamp(38px,7vw,60px)/1.04 Inter;letter-spacing:-.035em;margin:18px 0 14px}
+h1 span{color:var(--muted)}
+.lead{font-size:19px;color:var(--muted);max-width:600px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px}
+.how div{background:var(--tile);border-radius:16px;padding:16px}
+.how b{display:block;font:700 22px/1 Inter;color:var(--red);margin-bottom:6px}
+.how span{font-size:14px;font-weight:500;line-height:1.35;display:block}
+.blk{padding:48px 0;border-top:1px solid var(--line)}
+.step{font:600 13px/1 Inter;color:var(--red);letter-spacing:.02em}
+h2{font:700 clamp(28px,5vw,40px)/1.1 Inter;letter-spacing:-.03em;margin:10px 0 8px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:26px}
+.dirs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dir{background:var(--tile);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .dir img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
-.dir .b{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.dir h3{font:400 28px/1 var(--d)}
-.dir ul{list-style:none;font-size:14px;opacity:.85}
-.dir li{padding:3px 0 3px 14px;position:relative}.dir li:before{content:"–";position:absolute;left:0;color:var(--ac)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:500 14px/1 var(--s);padding:13px 18px;border-radius:40px;border:1px solid var(--c);color:var(--c);text-decoration:none;background:transparent;cursor:pointer}
-.btn.f{background:var(--c);color:var(--w)}
+.dir .b{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dir .lbl{font:600 13px/1 Inter;color:var(--red)}
+.dir h3{font:700 24px/1.1 Inter;letter-spacing:-.02em}
+.dir p{font-size:15px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 Inter;padding:14px 20px;border-radius:30px;border:0;cursor:pointer;text-decoration:none;transition:background .2s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red-h)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(118,118,128,.12);color:var(--ink)}
 .dir .btn{margin-top:auto;align-self:flex-start}
-/* choice pills */
-.q{padding:18px 0;border-top:1px solid var(--l)}
-.q:first-of-type{border-top:0}
-.qh{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.qh b{font:400 22px/1.2 var(--d)}
-.qh small{font:400 11px/1.3 var(--m);opacity:.6;letter-spacing:.04em}
-.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.qs{display:grid;gap:12px}
+.q{background:var(--tile);border-radius:var(--r);padding:20px}
+.q h4{font:600 18px/1.3 Inter;letter-spacing:-.01em}
+.q .hint{font-size:14px;color:var(--muted);margin-top:3px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .opts input{position:absolute;opacity:0;pointer-events:none}
-.opts label{font:500 13px/1 var(--s);padding:10px 14px;border:1px solid var(--l);border-radius:40px;cursor:pointer;background:#fbf6ee;transition:.15s}
-.opts input:checked+label{background:var(--c);color:var(--w);border-color:var(--c)}
-.opts input:focus-visible+label{outline:2px solid var(--ac);outline-offset:2px}
-.note{width:100%;margin-top:10px;font:400 14px/1.4 var(--s);color:var(--c);background:transparent;border:0;border-bottom:1px solid var(--l);padding:8px 0;resize:none}
-.note:focus{outline:0;border-color:var(--ac)}
-.big .opts label{padding:14px 18px;font-size:14px}
-.rec{font:400 11px/1 var(--m);color:var(--ac);margin-left:4px}
-/* audit */
-.aud{display:grid;gap:0}
-.ai{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:16px 0;border-top:1px solid var(--l)}
-.ai:first-child{border-top:0}
-.ai .n{font:400 12px/1.6 var(--m);color:var(--ac)}
-.ai b{font-weight:500}
-.ai p{font-size:15px;opacity:.82;margin-top:3px}
-/* send */
-.send{background:var(--c);color:var(--w);border:0}
-.send h2 em{color:#e0a172}
-.send .sub{opacity:.75}
-.send input[type=text]{width:100%;max-width:420px;font:400 16px var(--s);color:var(--w);background:transparent;border:0;border-bottom:1px solid rgba(246,233,207,.3);padding:10px 0;margin-bottom:22px}
-.send input:focus{outline:0;border-color:#e0a172}
-.send .btn{border-color:var(--w);color:var(--w)}
-.send .btn.f{background:var(--w);color:var(--c)}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-#msg{font:400 12px var(--m);margin-top:14px;opacity:.7;min-height:1em}
-footer{padding:26px 0 40px;font:400 11px/1.6 var(--m);opacity:.55;text-align:center}
-@media(max-width:640px){.dirs{grid-template-columns:1fr}section{padding:42px 0}}
+.opts label{font:500 15px/1.2 Inter;padding:11px 15px;border-radius:30px;background:#fff;border:1.5px solid transparent;cursor:pointer;transition:.15s;user-select:none}
+.opts label:hover{border-color:rgba(0,0,0,.12)}
+.opts input:checked+label{background:var(--red);color:#fff;border-color:var(--red)}
+.opts input:focus-visible+label{outline:2px solid var(--ink);outline-offset:2px}
+.opts.multi input:checked+label:before{content:"✓ "}
+textarea,input[type=text]{width:100%;font:400 16px/1.45 Inter;color:var(--ink);background:#fff;border:1.5px solid transparent;border-radius:14px;padding:12px 14px;margin-top:12px;resize:vertical}
+textarea:focus,input:focus{outline:0;border-color:var(--red)}
+textarea::placeholder,input::placeholder{color:#a1a1a6}
+.sec{background:var(--tile);border-radius:var(--r);padding:18px;margin-bottom:14px}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec-h h4{font:600 19px/1.25 Inter;letter-spacing:-.01em}
+.sec-h small{font:500 13px Inter;color:var(--muted)}
+.sec-h .n{color:var(--red);margin-right:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.pair.one{grid-template-columns:1fr}
+.shot{position:relative;border-radius:12px;overflow:hidden;background:#e8e8ed;cursor:zoom-in}
+.shot img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}
+.shot span{position:absolute;left:8px;top:8px;font:600 12px/1 Inter;background:rgba(255,255,255,.92);color:var(--ink);padding:6px 9px;border-radius:20px}
+.pair.one .shot{max-width:440px}
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ai{background:var(--tile);border-radius:var(--r);padding:20px}
+.ai b{display:block;font:600 17px/1.3 Inter;margin-bottom:4px}
+.ai p{font-size:15px;color:var(--muted)}
+.ai i{font-style:normal;font:700 13px Inter;color:var(--red);display:block;margin-bottom:8px}
+.wa{background:var(--ink);color:#fff;border-radius:var(--r);padding:24px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:12px}
+.wa h4{font:600 19px/1.3 Inter}.wa p{font-size:15px;color:#a1a1a6;margin-top:4px;max-width:460px}
+.wa .btn{background:#25D366;color:#0b2e17}
+.send{background:var(--tile);border-radius:28px;padding:32px 24px;margin:48px 0 20px;text-align:center}
+.send h2{margin-top:6px}
+.send .sub{margin:0 auto 20px}
+.send input{max-width:380px;text-align:center;margin:0 auto 18px;display:block}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#msg{font:500 14px Inter;color:var(--muted);margin-top:14px;min-height:1.2em}
+footer{padding:20px 0 50px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:10px}
+@media(max-width:680px){
+ body{font-size:16px}
+ .how{grid-template-columns:1fr 1fr}
+ .dirs,.aud{grid-template-columns:1fr}
+ .pair{grid-template-columns:1fr}
+ .blk{padding:40px 0}
+}
 </style>
 </head>
 <body>
 
-<header>
- <div class="wrap">
-  <div class="top"><img src="../assets/logo.svg" alt="Neoarchis"><span class="k">Website review · Dec 2026</span></div>
-  <h1>Two directions.<br><em>One website.</em></h1>
-  <p class="lead">Open both concepts, tap what you like, and send it back. About five minutes, no meeting needed. We take it from there.</p>
-  <div class="steps"><span>01 · Look at both</span><span>02 · Pick, section by section</span><span>03 · Answer six quick questions</span><span>04 · Send</span></div>
- </div>
-</header>
+<div class="bar"><div class="wrap">
+ <a class="logo" href="https://thebeyondbranding.com" target="_blank" rel="noopener"><img src="beyond-mark.svg" alt="">BEYOND<em>BRANDING</em></a>
+ <span class="prog" id="prog"><b>0</b> answered</span>
+</div></div>
 
-<section>
- <div class="wrap">
-  <span class="k">Step 01</span>
-  <h2>Look at <em>both</em>.</h2>
-  <p class="sub">Best on a laptop, then check on your phone. Scroll all the way down on each.</p>
-  <div class="dirs">
-   <div class="dir">
-    <img src="../assets/courtyard.webp" alt="Direction A preview" loading="lazy">
-    <div class="b">
-     <span class="k">Direction A</span>
-     <h3>The Studio</h3>
-     <ul><li>Calm, editorial, image-led</li><li>Material studies + brand film slot</li><li>Light and fast on every phone</li></ul>
-     <a class="btn" href="https://neoarchis.vercel.app" target="_blank" rel="noopener">Open A ↗</a>
-    </div>
-   </div>
-   <div class="dir">
-    <img src="cinematic.jpg" alt="Direction B preview" loading="lazy">
-    <div class="b">
-     <span class="k">Direction B</span>
-     <h3>The Courtyard</h3>
-     <ul><li>A live 3D courtyard you walk through</li><li>Sun moves 9am → 5pm as you scroll</li><li>Adds Model + Principles sections</li></ul>
-     <a class="btn" href="https://neoarchis-cinematic-1eav.vercel.app" target="_blank" rel="noopener">Open B ↗</a>
-    </div>
-   </div>
-  </div>
+<div class="wrap">
+
+<section class="hero">
+ <span class="tag">Neoarchis · Website review</span>
+ <h1>Help us pick the final website. <span>Mostly just taps.</span></h1>
+ <p class="lead">We made two directions. Tell us what you like, what's missing and where to take it. About 10 minutes. Your answers come straight to us, and we build the final version from them.</p>
+ <div class="how">
+  <div><b>1</b><span>Look at both websites</span></div>
+  <div><b>2</b><span>Comment on each section</span></div>
+  <div><b>3</b><span>Pick a direction and add what's missing</span></div>
+  <div><b>4</b><span>Press send</span></div>
  </div>
 </section>
 
-<section>
- <div class="wrap" id="picks">
-  <span class="k">Step 02</span>
-  <h2>Pick, <em>section by section</em>.</h2>
-  <p class="sub">Our recommendation is to merge: B's courtyard as the first impression, A's lightness everywhere else, all on neoarchis.vercel.app. Change anything you disagree with.</p>
-
-  <div class="q big" data-q="Overall direction">
-   <div class="qh"><b>Overall direction</b></div>
-   <div class="opts" data-name="overall"></div>
-  </div>
+<section class="blk">
+ <div class="step">Step 1</div>
+ <h2>Look at both websites</h2>
+ <p class="sub">Open each and scroll to the end. A laptop is best, then a quick check on your phone.</p>
+ <div class="dirs">
+  <div class="dir"><img src="s/a-hero.webp" alt="Direction A first screen" loading="lazy"><div class="b">
+   <span class="lbl">Direction A</span><h3>The Studio</h3>
+   <p>Calm and editorial. Light cream pages with large photos. Loads fast on any phone.</p>
+   <a class="btn dark" href="https://neoarchis.vercel.app" target="_blank" rel="noopener">Open A ↗</a></div></div>
+  <div class="dir"><img src="s/b-hero.webp" alt="Direction B first screen" loading="lazy"><div class="b">
+   <span class="lbl">Direction B</span><h3>The Courtyard</h3>
+   <p>Cinematic. You walk through a live 3D courtyard, and the sun moves as you scroll.</p>
+   <a class="btn dark" href="https://neoarchis-cinematic-1eav.vercel.app" target="_blank" rel="noopener">Open B ↗</a></div></div>
  </div>
 </section>
 
-<section>
- <div class="wrap">
-  <span class="k">Audit</span>
-  <h2>What we fix <em>before launch</em>.</h2>
-  <p class="sub">Already on our list, whichever direction you choose.</p>
-  <div class="aud">
-   <div class="ai"><span class="n">01</span><div><b>An enquiry path that actually works.</b><p>Today the Instagram bio opens a hiring page and the site form only opens an email draft. We add a WhatsApp button and point the bio to the website.</p></div></div>
-   <div class="ai"><span class="n">02</span><div><b>Real proof over renders.</b><p>Concept images stay clearly labelled as studies. The first real project, site photo or drawing set replaces them the day you send it.</p></div></div>
-   <div class="ai"><span class="n">03</span><div><b>Fast on every phone.</b><p>The 3D courtyard runs on desktop; phones get the light film version, so nobody waits on a heavy page.</p></div></div>
-   <div class="ai"><span class="n">04</span><div><b>One brand line, everywhere.</b><p>Instagram has used three different lines. We lock one and use it on the site, bio and posts.</p></div></div>
-   <div class="ai"><span class="n">05</span><div><b>Found on Google.</b><p>Proper page titles, share previews, a domain of your own and a Google Business profile for "architects in Indore".</p></div></div>
-   <div class="ai"><span class="n">06</span><div><b>Room to grow.</b><p>A Projects page and the brand film slot ready to switch on as real work comes in.</p></div></div>
-  </div>
+<section class="blk">
+ <div class="step">Step 2</div>
+ <h2>Section by section</h2>
+ <p class="sub">For each section, pick the version you prefer and add a comment if you like. Tap any image to see it bigger.</p>
+ <div id="secs"></div>
+</section>
+
+<section class="blk">
+ <div class="step">Step 3</div>
+ <h2>Choose the direction</h2>
+ <p class="sub">There are no wrong answers. Pick whatever feels most like Neoarchis.</p>
+ <div class="qs" id="mcq"></div>
+</section>
+
+<section class="blk">
+ <div class="step">Step 4</div>
+ <h2>What's missing?</h2>
+ <p class="sub">Tick anything you want on the website, then suggest your own sections.</p>
+ <div class="qs" id="missing"></div>
+</section>
+
+<section class="blk">
+ <div class="step">Step 5</div>
+ <h2>References</h2>
+ <p class="sub">Share websites, studios or anything else whose look you like. Links are perfect.</p>
+ <div class="qs" id="refs"></div>
+ <div class="wa">
+  <div><h4>Have images or screenshots?</h4><p>Send visual references on WhatsApp: Pinterest boards, Instagram posts, photos of spaces or project pictures. Anything helps.</p></div>
+  <a class="btn" id="waRef" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
  </div>
 </section>
 
-<section>
- <div class="wrap" id="asks">
-  <span class="k">Step 03</span>
-  <h2>Six quick <em>answers</em>.</h2>
-  <p class="sub">These are the only things holding us back. One line each is plenty.</p>
+<section class="blk">
+ <div class="step">Step 6</div>
+ <h2>A few practical details</h2>
+ <p class="sub">We need these to go live. One line each is plenty.</p>
+ <div class="qs" id="asks"></div>
+</section>
+
+<section class="blk">
+ <div class="step">Our audit</div>
+ <h2>What we're fixing before launch</h2>
+ <p class="sub">We'll do these whichever direction you choose. No action is needed from you.</p>
+ <div class="aud">
+  <div class="ai"><i>01</i><b>Enquiries that actually arrive</b><p>A WhatsApp button on the site. The Instagram bio currently links to a hiring page, so we'll point it to the website.</p></div>
+  <div class="ai"><i>02</i><b>Real work over renders</b><p>Concept images stay labelled as concepts. Your real projects, drawings and site photos replace them as soon as you share them.</p></div>
+  <div class="ai"><i>03</i><b>Fast on every phone</b><p>The 3D experience runs on laptops, and phones get a light version so nobody waits.</p></div>
+  <div class="ai"><i>04</i><b>One clear brand line</b><p>Instagram has used three different lines. We'll lock one and use it everywhere.</p></div>
+  <div class="ai"><i>05</i><b>Found on Google</b><p>Proper page titles, link previews, your own domain and a Google Business profile.</p></div>
+  <div class="ai"><i>06</i><b>Room to grow</b><p>A Projects page and the brand film slot, ready to switch on as real work comes in.</p></div>
  </div>
 </section>
 
-<section class="send">
- <div class="wrap">
-  <span class="k" style="color:#e0a172">Step 04</span>
-  <h2>Send it <em>back</em>.</h2>
-  <p class="sub">Your picks come straight to Ayush's inbox. References and extra ideas are welcome on WhatsApp anytime. We'll share the merged site within 2–3 days of hearing from you.</p>
-  <input type="text" id="who" placeholder="Your name" autocomplete="name">
-  <div class="row">
-   <button class="btn f" id="em">Send by email</button>
-   <button class="btn" id="wa">Send on WhatsApp</button>
-   <button class="btn" id="cp">Copy text</button>
-  </div>
-  <div id="msg"></div>
+<div class="send">
+ <div class="step">Done</div>
+ <h2>Send your feedback</h2>
+ <p class="sub">It comes straight to Ayush's inbox. We'll study it, then come back with the final direction, copy and sections.</p>
+ <input type="text" id="who" placeholder="Your name" autocomplete="name">
+ <div class="row">
+  <button class="btn red" id="em">Send by email</button>
+  <button class="btn ghost" id="wa">Send on WhatsApp</button>
+  <button class="btn ghost" id="cp">Copy text</button>
  </div>
-</section>
+ <div id="msg"></div>
+</div>
+</div>
 
-<footer>Prepared by Beyond Branding for Neoarchis · Private review page</footer>
+<footer>Prepared for Neoarchis by <a href="https://thebeyondbranding.com" target="_blank" rel="noopener">Beyond Branding</a> · Your answers are saved on this device until you send them.</footer>
+<div id="lb"><img alt=""></div>
 
 <script>
 const WA='19108301588', MAIL='ayush@thebeyondbranding.com';
-const SECTIONS=[
- ['Hero / first screen','A: courtyard photo · B: live 3D courtyard','B'],
- ['The premise','In both','Either'],
- ['The problem (4 gaps)','In both','Either'],
- ['The model: one studio, one thread','B only','B'],
- ['Process: six steps','In both','B'],
- ['Capabilities','In both','Either'],
- ['Principles: light, mass, detail, cost','B only','B'],
- ['Material studies (concept images)','A only','A'],
- ['Brand film slot','A only','A'],
- ['Contact','A: email · B: form + email','B'],
+const SECS=[
+ ['First screen','What people see first','a-hero','b-hero'],
+ ['The premise','Why Neoarchis exists','a-premise','b-premise'],
+ ['The problem','The 4 gaps in most projects','a-problem','b-problem'],
+ ['One studio, one thread','How you work, in 3 points','','b-model'],
+ ['Process','The six steps','a-process','b-process'],
+ ['Capabilities','What you do','a-cap','b-cap'],
+ ['Principles','Light, mass, detail, cost','','b-principles'],
+ ['Statement','A closing thought','a-ethos','b-ethos'],
+ ['Material studies + film','Concept images and the brand film slot','a-studies',''],
+ ['Contact','How people reach you','a-contact','b-contact'],
 ];
-const ASKS=[
- ['Domain','Do you own neoarchis.com / .in, or should we buy one?'],
- ['Enquiries','Which email and WhatsApp number should enquiries go to?'],
- ['Real work','Any project photos, site shots or drawings we can show?'],
- ['rDASH','Can we show rDASH screens, or keep it as a mention?'],
- ['Founder','Name, photo and a line for the founder section?'],
- ['Area','Indore only, or projects across India?'],
+const MCQ=[
+ ['feel','Overall feel','What should a visitor feel first?',['Calm and editorial (A)','Cinematic and immersive (B)','Mix of both'],0],
+ ['color','Colour','',['Light cream','Deep terracotta','Mix: dark first screen, light pages'],0],
+ ['motion','Movement','',['Minimal, simple scroll','Rich 3D everywhere','3D on laptop, simple on phone'],0],
+ ['copy','Words on the site','',['Short and bold','Detailed, explain everything','Keep it as it is now'],0],
+ ['images','Images','',['Only our real projects','Labelled concept images are fine','Concepts until real photos are ready'],0],
+ ['client','Who are we mainly speaking to?','Pick all that apply',['Homeowners','Offices and workplaces','Retail and hospitality','Developers and builders'],1],
+ ['action','What should visitors do?','Main button on the site',['WhatsApp us','Call us','Fill a form','Book a consultation'],0],
+ ['founder','The founder on the website','',['Front and centre','A small section','Studio only, no faces'],0],
+ ['position','How should Neoarchis feel?','Pick up to two',['Premium and exclusive','Expert and trustworthy','Modern and tech-driven','Warm and approachable'],1],
 ];
-const picks=document.getElementById('picks');
-function opts(el,name,items,def){
- items.forEach((t,i)=>{const id=name+'-'+i;
-  el.insertAdjacentHTML('beforeend',`<input type="radio" name="${name}" id="${id}" value="${t}"${t===def?' checked':''}><label for="${id}">${t}${t===def?' <span class="rec">rec.</span>':''}</label>`)});
-}
-// overall
-(()=>{const o=document.querySelector('[data-name=overall]');opts(o,'overall',['A · Studio','B · Courtyard','Merge both'],'Merge both');
- o.parentElement.insertAdjacentHTML('beforeend','<textarea class="note" rows="1" data-for="overall" placeholder="Anything you love or dislike overall? (optional)"></textarea>')})();
-SECTIONS.forEach(([t,where,def],i)=>{
- picks.insertAdjacentHTML('beforeend',`<div class="q"><div class="qh"><b>${t}</b><small>${where}</small></div><div class="opts" id="s${i}"></div><textarea class="note" rows="1" data-for="s${i}" placeholder="Comment (optional)"></textarea></div>`);
- opts(document.getElementById('s'+i),'s'+i,['A','B','Either','Drop'],def);
-});
-const asks=document.getElementById('asks');
-ASKS.forEach(([t,q],i)=>asks.insertAdjacentHTML('beforeend',`<div class="q"><div class="qh"><b>${t}</b></div><textarea class="note" rows="1" data-for="a${i}" placeholder="${q}"></textarea></div>`));
-// autosize + draft
-const KEY='neoarchis-review';
+const MISSING=['Projects / portfolio','Founder and team','Client testimonials','rDASH (your system)','Service detail pages','FAQs','Before and after','Blog / insights','Careers','Instagram feed','Office address + map','Awards / press'];
+const REFS=[['r_sites','Websites you like','Paste links, e.g. other architects or studios'],['r_why','What do you like about them?','Colours, layout, photos, feel…'],['r_avoid','Anything you dislike or want to avoid?','']];
+const ASKS=[['Domain','Have you bought a domain? Which one? If not, should we buy it?'],['Enquiries','Which email and WhatsApp number should enquiries go to?'],['Real work','Do you have project photos, site shots or drawings we can use?'],['rDASH','Can we show rDASH screens, or only mention it?'],['Founder','Founder name, photo and a one-line intro'],['Area','Indore only, or projects across India?']];
+
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/"/g,'&quot;');
+function pills(name,items,multi){return `<div class="opts${multi?' multi':''}">`+items.map((t,i)=>`<input type="${multi?'checkbox':'radio'}" name="${name}" id="${name}-${i}" value="${esc(t)}"><label for="${name}-${i}">${t}</label>`).join('')+'</div>'}
+$('#secs').innerHTML=SECS.map(([t,w,a,b],i)=>{
+ const only=!a?'Only in B':!b?'Only in A':'In both';
+ const imgs=[a&&`<div class="shot" data-src="s/${a}.webp"><img src="s/${a}.webp" alt="${t}, direction A" loading="lazy"><span>A</span></div>`,b&&`<div class="shot" data-src="s/${b}.webp"><img src="s/${b}.webp" alt="${t}, direction B" loading="lazy"><span>B</span></div>`].filter(Boolean).join('');
+ const opts=a&&b?['Prefer A','Prefer B','Mix both','Remove it']:['Keep it','Change it','Remove it'];
+ return `<div class="sec"><div class="sec-h"><h4><span class="n">${String(i+1).padStart(2,'0')}</span>${t}</h4><small>${w} · ${only}</small></div><div class="pair${a&&b?'':' one'}">${imgs}</div>${pills('s'+i,opts)}<textarea rows="1" data-k="c_s${i}" placeholder="Comment on this section (optional)"></textarea></div>`}).join('');
+$('#mcq').innerHTML=MCQ.map(([k,t,h,o,multi])=>`<div class="q"><h4>${t}</h4>${h?`<div class="hint">${h}</div>`:''}${pills(k,o,multi)}</div>`).join('')+
+ `<div class="q"><h4>Anything else about the direction?</h4><textarea rows="2" data-k="dir_note" placeholder="Optional"></textarea></div>`;
+$('#missing').innerHTML=`<div class="q"><h4>Add to the website</h4><div class="hint">Pick all that apply</div>${pills('miss',MISSING,1)}</div>`+
+ `<div class="q"><h4>Suggest your own sections</h4><div class="hint">Anything we haven't thought of</div><textarea rows="3" data-k="new_secs" placeholder="e.g. A page about our materials library…"></textarea></div>`;
+$('#refs').innerHTML=REFS.map(([k,t,p])=>`<div class="q"><h4>${t}</h4><textarea rows="2" data-k="${k}" placeholder="${p||'Optional'}"></textarea></div>`).join('');
+$('#asks').innerHTML=ASKS.map(([t,p],i)=>`<div class="q"><h4>${t}</h4><textarea rows="1" data-k="a${i}" placeholder="${p}"></textarea></div>`).join('');
+$('#waRef').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Ayush, here are some visual references for the Neoarchis website:');
+
+document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>{$('#lb img').src=s.dataset.src;$('#lb').classList.add('on')});
+$('#lb').onclick=()=>$('#lb').classList.remove('on');
+
+const KEY='neoarchis-review-v2';
+function state(){const s={};
+ document.querySelectorAll('input[type=radio]:checked').forEach(i=>s[i.name]=i.value);
+ document.querySelectorAll('input[type=checkbox]:checked').forEach(i=>(s[i.name]=s[i.name]||[]).push(i.value));
+ document.querySelectorAll('textarea[data-k]').forEach(t=>{if(t.value.trim())s[t.dataset.k]=t.value.trim()});
+ s.who=$('#who').value.trim();return s}
+function count(){const s=state();let n=0;Object.keys(s).forEach(k=>{if(k!=='who'&&s[k]&&s[k].length)n++});$('#prog').innerHTML=`<b>${n}</b> answered`}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state()))}catch(e){}count()}
 document.querySelectorAll('textarea').forEach(t=>t.addEventListener('input',()=>{t.style.height='auto';t.style.height=t.scrollHeight+'px';save()}));
-document.addEventListener('change',save);
-function state(){const s={};document.querySelectorAll('input:checked').forEach(i=>s[i.name]=i.value);document.querySelectorAll('textarea').forEach(t=>s['n_'+t.dataset.for]=t.value);s.who=document.getElementById('who').value;return s}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state()))}catch(e){}}
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){Object.entries(s).forEach(([k,v])=>{if(k==='who')document.getElementById('who').value=v;else if(k.startsWith('n_')){const t=document.querySelector(`textarea[data-for="${k.slice(2)}"]`);if(t)t.value=v}else{const i=document.querySelector(`input[name="${k}"][value="${v}"]`);if(i)i.checked=true}})}}catch(e){}
-document.getElementById('who').addEventListener('input',save);
-function text(){const s=state(),L=[];
+document.addEventListener('change',save);$('#who').addEventListener('input',save);
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)Object.entries(s).forEach(([k,v])=>{
+ if(k==='who')$('#who').value=v;
+ else if(Array.isArray(v))v.forEach(x=>{const i=document.querySelector(`input[name="${k}"][value="${esc(x)}"]`);if(i)i.checked=true});
+ else{const t=document.querySelector(`textarea[data-k="${k}"]`);if(t)t.value=v;else{const i=document.querySelector(`input[name="${k}"][value="${esc(v)}"]`);if(i)i.checked=true}}})}catch(e){}
+count();
+
+function text(){const s=state(),L=[],v=x=>Array.isArray(x)?x.join(', '):x;
  L.push('NEOARCHIS · Website feedback'+(s.who?' from '+s.who:''),'');
- L.push('Overall: '+(s.overall||'-')+(s.n_overall?' — '+s.n_overall:''),'');
- L.push('Sections:');SECTIONS.forEach(([t],i)=>L.push('• '+t+': '+(s['s'+i]||'-')+(s['n_s'+i]?' — '+s['n_s'+i]:'')));
- const a=ASKS.map(([t],i)=>s['n_a'+i]?'• '+t+': '+s['n_a'+i]:null).filter(Boolean);
- if(a.length){L.push('','Answers:',...a)}
+ L.push('SECTIONS');SECS.forEach(([t],i)=>{if(s['s'+i]||s['c_s'+i])L.push('• '+t+': '+(s['s'+i]||'-')+(s['c_s'+i]?' · '+s['c_s'+i]:''))});
+ L.push('','DIRECTION');MCQ.forEach(([k,t])=>{if(s[k])L.push('• '+t+': '+v(s[k]))});if(s.dir_note)L.push('• Note: '+s.dir_note);
+ if(s.miss||s.new_secs){L.push('','MISSING');if(s.miss)L.push('• Add: '+v(s.miss));if(s.new_secs)L.push('• Suggested: '+s.new_secs)}
+ const r=REFS.filter(([k])=>s[k]);if(r.length){L.push('','REFERENCES');r.forEach(([k,t])=>L.push('• '+t+': '+s[k]))}
+ const a=ASKS.map(([t],i)=>s['a'+i]?'• '+t+': '+s['a'+i]:null).filter(Boolean);if(a.length)L.push('','DETAILS',...a);
  return L.join('\n')}
-const msg=m=>document.getElementById('msg').textContent=m;
-document.getElementById('wa').onclick=()=>window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text()),'_blank');
-document.getElementById('em').onclick=()=>location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Neoarchis website feedback')+'&body='+encodeURIComponent(text());
-document.getElementById('cp').onclick=async()=>{try{await navigator.clipboard.writeText(text());msg('Copied. Paste it in the group.')}catch(e){msg('Copy blocked by the browser; use WhatsApp or email.')}};
+const msg=m=>$('#msg').textContent=m;
+$('#em').onclick=()=>{const w=state().who;location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Neoarchis website feedback'+(w?' – '+w:''))+'&body='+encodeURIComponent(text());msg('Your email app should open with everything filled in. Just press send.')};
+$('#wa').onclick=()=>window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text()),'_blank');
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(text());msg('Copied. Paste it anywhere.')}catch(e){msg('Copy was blocked. Please use email instead.')}};
 </script>
 </body>
 </html>
