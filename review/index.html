@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Neoarchis website review · Beyond Branding</title>
-<link rel="icon" href="beyond-mark.svg">
+<link rel="icon" href="/review/beyond-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -101,7 +101,7 @@ footer a{color:var(--muted)}
 <body>
 
 <div class="bar"><div class="wrap">
- <a class="logo" href="https://thebeyondbranding.com" target="_blank" rel="noopener"><img src="beyond-mark.svg" alt="">BEYOND<em>BRANDING</em></a>
+ <a class="logo" href="https://thebeyondbranding.com" target="_blank" rel="noopener"><img src="/review/beyond-mark.svg" alt="">BEYOND<em>BRANDING</em></a>
  <span class="prog" id="prog"><b>0</b> answered</span>
 </div></div>
 
@@ -124,11 +124,11 @@ footer a{color:var(--muted)}
  <h2>Look at both websites</h2>
  <p class="sub">Open each and scroll to the end. A laptop is best, then a quick check on your phone.</p>
  <div class="dirs">
-  <div class="dir"><img src="s/a-hero.webp" alt="Direction A first screen" loading="lazy"><div class="b">
+  <div class="dir"><img src="/review/s/a-hero.webp" alt="Direction A first screen" loading="lazy"><div class="b">
    <span class="lbl">Direction A</span><h3>The Studio</h3>
    <p>Calm and editorial. Light cream pages with large photos. Loads fast on any phone.</p>
    <a class="btn dark" href="https://neoarchis.vercel.app" target="_blank" rel="noopener">Open A ↗</a></div></div>
-  <div class="dir"><img src="s/b-hero.webp" alt="Direction B first screen" loading="lazy"><div class="b">
+  <div class="dir"><img src="/review/s/b-hero.webp" alt="Direction B first screen" loading="lazy"><div class="b">
    <span class="lbl">Direction B</span><h3>The Courtyard</h3>
    <p>Cinematic. You walk through a live 3D courtyard, and the sun moves as you scroll.</p>
    <a class="btn dark" href="https://neoarchis-cinematic-1eav.vercel.app" target="_blank" rel="noopener">Open B ↗</a></div></div>
@@ -239,7 +239,7 @@ const esc=s=>s.replace(/"/g,'&quot;');
 function pills(name,items,multi){return `<div class="opts${multi?' multi':''}">`+items.map((t,i)=>`<input type="${multi?'checkbox':'radio'}" name="${name}" id="${name}-${i}" value="${esc(t)}"><label for="${name}-${i}">${t}</label>`).join('')+'</div>'}
 $('#secs').innerHTML=SECS.map(([t,w,a,b],i)=>{
  const only=!a?'Only in B':!b?'Only in A':'In both';
- const imgs=[a&&`<div class="shot" data-src="s/${a}.webp"><img src="s/${a}.webp" alt="${t}, direction A" loading="lazy"><span>A</span></div>`,b&&`<div class="shot" data-src="s/${b}.webp"><img src="s/${b}.webp" alt="${t}, direction B" loading="lazy"><span>B</span></div>`].filter(Boolean).join('');
+ const imgs=[a&&`<div class="shot" data-src="/review/s/${a}.webp"><img src="/review/s/${a}.webp" alt="${t}, direction A" loading="lazy"><span>A</span></div>`,b&&`<div class="shot" data-src="/review/s/${b}.webp"><img src="/review/s/${b}.webp" alt="${t}, direction B" loading="lazy"><span>B</span></div>`].filter(Boolean).join('');
  const opts=a&&b?['Prefer A','Prefer B','Mix both','Remove it']:['Keep it','Change it','Remove it'];
  return `<div class="sec"><div class="sec-h"><h4><span class="n">${String(i+1).padStart(2,'0')}</span>${t}</h4><small>${w} · ${only}</small></div><div class="pair${a&&b?'':' one'}">${imgs}</div>${pills('s'+i,opts)}<textarea rows="1" data-k="c_s${i}" placeholder="Comment on this section (optional)"></textarea></div>`}).join('');
 $('#mcq').innerHTML=MCQ.map(([k,t,h,o,multi])=>`<div class="q"><h4>${t}</h4>${h?`<div class="hint">${h}</div>`:''}${pills(k,o,multi)}</div>`).join('')+
