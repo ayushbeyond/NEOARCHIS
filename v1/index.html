@@ -1,0 +1,327 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NEOARCHIS — We design it. We build it.</title>
+<meta name="description" content="Neoarchis is a design + build studio for workplaces, commercial spaces, hospitality and homes. One team from first sketch to final handover.">
+<style>
+@font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-display:swap;src:url(../assets/fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:300;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:400;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:500;font-display:swap;src:url(../assets/fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist Mono';font-display:swap;src:url(../assets/fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+:root{--iv:#f3eee6;--g:#e6e1d8;--ink:#1f1712;--mut:rgba(31,23,18,.62);--line:rgba(31,23,18,.14);--cu:#6c3715;--ac:#9a5524;--dk:#1d140e;
+--s:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--d:"Instrument Serif",Georgia,serif;--m:"Geist Mono",ui-monospace,Menlo,monospace;--e:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--iv);color:var(--ink);font:400 16px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+em{font:italic 400 1.06em var(--d);letter-spacing:-.01em;color:var(--ac)}
+.w{max-width:1320px;margin:0 auto;padding:0 28px}
+.k{font:11px/1.4 var(--m);letter-spacing:.16em;text-transform:uppercase;color:var(--ac)}
+h1,h2{font-weight:500;letter-spacing:-.035em;line-height:1.02}
+h2{font-size:clamp(34px,4.6vw,64px)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut);max-width:560px}
+/* angular outline button, from the reference */
+.bt{--c:currentColor;position:relative;display:inline-flex;align-items:center;gap:10px;padding:13px 30px;font:500 14px var(--s);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));background:var(--c);transition:.3s}
+.bt span{position:relative;z-index:1}.bt:before{content:"";position:absolute;inset:1px;background:var(--bb,var(--iv));clip-path:inherit;transition:.3s}
+.bt:hover:before{opacity:0}.bt:hover{color:var(--hv,var(--iv))}
+.bt.lt{color:#fff;--bb:transparent}.bt.lt:before{background:rgba(0,0,0,.15);backdrop-filter:blur(6px)}.bt.lt:hover{color:var(--ink)}.bt.lt{--c:#fff}
+.bt.fill{color:#fff;--c:var(--cu)}.bt.fill:before{opacity:0}
+/* nav: hides on scroll down, returns on scroll up */
+nav{position:fixed;inset:0 0 auto;z-index:40;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;color:#fff;transition:transform .5s var(--e),background .4s,color .4s}
+nav.solid{background:rgba(243,238,230,.92);backdrop-filter:blur(14px);color:var(--ink);border-bottom:1px solid var(--line)}nav.up{transform:translateY(-100%)}
+.logo{display:flex;align-items:center;gap:12px;font:500 18px var(--s);letter-spacing:.2em}.logo img{height:34px;filter:brightness(0) invert(1);transition:.4s}nav.solid .logo img{filter:none}
+.logo small{font:10px var(--m);letter-spacing:.14em;opacity:.7}
+.nl{display:flex;gap:30px;align-items:center;font-size:14px}.nl a{opacity:.85}.nl a:hover{opacity:1}
+.burger{display:none;width:28px;height:14px;border-block:1.5px solid currentColor}
+/* hero: crossfading stills with slow push-in */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:var(--dk);color:#fff}
+.hero .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease}.hero .sl.on{opacity:1}
+.hero .sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:sepia(.18) saturate(.9) brightness(.88)}.hero .sl.on img{animation:push 9s linear forwards}
+@keyframes push{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,13,9,.45),transparent 30%,transparent 50%,rgba(20,13,9,.72))}
+.hc{position:absolute;z-index:2;right:28px;bottom:9vh;text-align:right;max-width:640px}
+.hc h1{font-size:clamp(40px,5.4vw,80px)}.hc p{margin:18px 0 28px 0;font-size:clamp(16px,1.4vw,19px);opacity:.86}
+.tags{position:absolute;z-index:2;left:28px;bottom:9vh;display:flex;flex-direction:column;gap:6px}
+.tags b{font:11px var(--m);letter-spacing:.16em;text-transform:uppercase;opacity:.35;transition:.6s}.tags b.on{opacity:1}
+.down{position:absolute;z-index:2;left:50%;bottom:26px;width:1px;height:46px;background:rgba(255,255,255,.35);overflow:hidden}.down:after{content:"";position:absolute;inset:0;background:#fff;animation:dn 2s infinite}@keyframes dn{from{transform:translateY(-100%)}to{transform:translateY(100%)}}
+section{position:relative}
+.pad{padding:clamp(90px,11vw,170px) 0}
+/* centred section head with drawn glyph */
+.sh{text-align:center;margin-bottom:64px}.sh svg{width:34px;height:34px;margin:0 auto 18px;stroke:var(--ink);fill:none;stroke-width:1.2}.sh h2{font-size:clamp(40px,5vw,70px)}.sh p{margin:16px auto 0}
+/* statement */
+.stmt{font-size:clamp(28px,3.6vw,52px);line-height:1.12;letter-spacing:-.03em;max-width:1080px}.stmt span{opacity:.18;transition:opacity .4s}.stmt span.on{opacity:1}
+.duo{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line);margin-top:80px}
+.duo div{background:var(--iv);padding:30px 24px}.duo b{display:block;font:500 40px/1 var(--s);letter-spacing:-.04em;margin-bottom:10px}.duo p{color:var(--mut);font-size:15px}
+/* full-bleed image with overlay copy */
+.fb{height:110vh;overflow:hidden;color:#fff;display:flex;align-items:flex-end}.fb .bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform}
+.fb:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(20,13,9,.75))}
+.fb .w{position:relative;z-index:1;width:100%;padding-bottom:12vh}.fb h2{max-width:720px}.fb p{max-width:520px;margin:18px 0 28px;opacity:.85}
+/* sectors */
+.sec{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sc{position:relative;aspect-ratio:3/4;overflow:hidden;color:#fff;background:var(--dk)}
+.sc .bg{position:absolute;inset:0;background:center/cover;transition:transform 1.2s var(--e);filter:sepia(.25) brightness(.8)}.sc:hover .bg{transform:scale(1.06)}
+.sc:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(20,13,9,.8))}
+.sc div{position:absolute;z-index:1;left:22px;right:22px;bottom:22px}.sc h3{font:500 22px/1.15 var(--s);letter-spacing:-.02em}.sc p{font-size:14px;opacity:.8;margin-top:6px}
+.sc .n{position:absolute;z-index:1;top:18px;left:22px;font:11px var(--m);letter-spacing:.14em}
+/* colour block: design + build */
+.cb{background:var(--cu);color:#f6ebdd}.cb .k{color:#e8c39e}.cb h2 em{color:#f3d3ad}
+.db{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(246,235,221,.22);margin-top:70px;border:1px solid rgba(246,235,221,.22)}
+.db>div{background:var(--cu);padding:44px 40px}.db h3{font:400 italic 44px/1 var(--d);margin-bottom:8px}.db>div>p{opacity:.75;max-width:420px}
+.db ul{list-style:none;margin-top:28px;border-top:1px solid rgba(246,235,221,.22)}.db li{padding:13px 0;border-bottom:1px solid rgba(246,235,221,.22);display:flex;justify-content:space-between;font-size:15px}.db li i{font:normal 11px var(--m);opacity:.55;letter-spacing:.1em}
+.one{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:56px;font:500 clamp(22px,2.4vw,34px)/1.1 var(--s);letter-spacing:-.03em}.one span{opacity:.5}
+/* services */
+.sv{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.sv>div{padding:34px 26px 40px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-height:400px;transition:background .4s}.sv>div:last-child{border:0}.sv>div:hover{background:var(--g)}
+.sv svg{width:44px;height:44px;stroke:var(--ac);fill:none;stroke-width:1.3}.sv h3{font:500 24px/1.1 var(--s);letter-spacing:-.025em}.sv p{color:var(--mut);font-size:15px}
+.sv ul{list-style:none;margin-top:auto;font:11px/2.1 var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+/* process */
+.pr{display:grid;grid-template-columns:.85fr 1.15fr;gap:8vw}.pr aside{position:sticky;top:120px;align-self:start}
+.st{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:30px 0;border-top:1px solid var(--line);opacity:.3;transition:opacity .6s}.st.on{opacity:1}.st b{font:12px var(--m);color:var(--ac);padding-top:6px}.st h3{font:500 24px var(--s);letter-spacing:-.02em}.st p{color:var(--mut);margin-top:6px;max-width:480px}
+.st small{display:inline-block;margin-top:10px;font:10px var(--m);letter-spacing:.14em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--line)}
+/* founder + past work */
+.fo-img{height:86vh;overflow:hidden;position:relative}.fo-img .bg{position:absolute;inset:-10% 0;background:center/cover;filter:sepia(.2) contrast(1.05)}
+.q{text-align:center;padding:110px 0 40px}.q svg{width:44px;height:30px;margin:0 auto 30px;fill:var(--ink)}
+.q blockquote{font-size:clamp(24px,2.8vw,38px);line-height:1.25;letter-spacing:-.02em;max-width:900px;margin:0 auto}.q cite{display:block;font:normal 13px var(--s);margin-top:26px}.q cite small{display:block;color:var(--mut)}
+.fo-bio{max-width:640px;margin:0 auto;text-align:center;color:var(--mut)}
+.pw{margin-top:110px;border-top:1px solid var(--line);padding-top:50px}
+.pw-h{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}.pw-h h3{font:500 30px var(--s);letter-spacing:-.03em}.pw-h p{color:var(--mut);font-size:14px;max-width:420px;margin-top:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{padding:9px 16px;border:1px solid var(--line);font-size:13px;border-radius:40px;transition:.25s}.tabs button.on{background:var(--ink);color:var(--iv);border-color:var(--ink)}
+.pj{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pc{transition:opacity .4s,transform .4s}.pc.hide{display:none}
+.pc .im{aspect-ratio:4/3;overflow:hidden;background:var(--g);position:relative}.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--e)}.pc:hover .im img{transform:scale(1.05)}
+.ph{position:absolute;inset:0;display:grid;place-items:center;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:24px 24px}.ph span{font:10px var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);background:var(--g);padding:4px 8px}
+.pc .meta{font:11px var(--m);letter-spacing:.06em;color:var(--mut);margin-top:12px;display:flex;gap:8px;align-items:center}.pc .meta:before{content:"";width:9px;height:9px;border:1px solid currentColor;transform:rotate(45deg)}
+.pc h4{font:500 16px/1.3 var(--s);margin-top:4px}
+/* why */
+.why{background:var(--g)}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.wg>div{background:var(--g);padding:36px 30px 40px;transition:background .4s}.wg>div:hover{background:var(--iv)}.wg b{font:12px var(--m);color:var(--ac)}.wg h3{font:500 21px/1.2 var(--s);letter-spacing:-.02em;margin:22px 0 10px}.wg p{color:var(--mut);font-size:15px}
+/* parallax band */
+.band{height:80vh;overflow:hidden;color:#fff;display:grid;place-items:center;text-align:center}.band .bg{position:absolute;inset:-15% 0;background:center/cover;filter:brightness(.55) sepia(.3)}.band h2{position:relative;font:400 italic clamp(44px,7vw,110px)/1 var(--d);letter-spacing:-.02em;max-width:1000px;padding:0 20px}
+/* journal */
+.jr{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.jr .im{aspect-ratio:4/3;overflow:hidden}.jr .im div{width:100%;height:100%;background:center/cover;transition:transform .9s var(--e);filter:sepia(.25)}.jr a:hover .im div{transform:scale(1.05)}
+.jr .meta{font:11px var(--m);letter-spacing:.06em;color:var(--mut);margin-top:14px}.jr h4{font:500 19px/1.3 var(--s);letter-spacing:-.015em;margin-top:4px}
+/* lead form */
+.lf{background:var(--dk);color:#f3eee6}.lf .k{color:#d9a777}
+.lfg{display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw}
+.lfg aside p{color:rgba(243,238,230,.65);margin-top:20px;max-width:420px}
+.lfg aside ul{list-style:none;margin-top:36px;display:grid;gap:12px;font-size:15px}.lfg aside li{display:flex;gap:12px;color:rgba(243,238,230,.8)}.lfg aside li:before{content:"→";color:#d9a777}
+.fm{background:rgba(243,238,230,.04);border:1px solid rgba(243,238,230,.14);padding:36px}
+.bar{height:2px;background:rgba(243,238,230,.12);margin-bottom:30px}.bar i{display:block;height:100%;width:33%;background:#d9a777;transition:width .5s var(--e)}
+.stp{display:none}.stp.on{display:block;animation:fi .5s var(--e)}@keyframes fi{from{opacity:0;transform:translateY(10px)}}
+.stp h3{font:500 24px/1.2 var(--s);letter-spacing:-.02em;margin-bottom:20px}.stp label.t{display:block;font:11px var(--m);letter-spacing:.12em;text-transform:uppercase;color:rgba(243,238,230,.55);margin:22px 0 10px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch input{position:absolute;opacity:0}.ch label{padding:11px 16px;border:1px solid rgba(243,238,230,.22);font-size:14px;cursor:pointer;transition:.2s}.ch label:hover{border-color:rgba(243,238,230,.5)}.ch input:checked+label{background:#f3eee6;color:var(--dk);border-color:#f3eee6}
+.ch input:focus-visible+label{outline:2px solid #d9a777}
+.fi{width:100%;background:none;border:0;border-bottom:1px solid rgba(243,238,230,.3);color:#f3eee6;font:inherit;padding:12px 0;outline:0}.fi:focus{border-color:#d9a777}.fi::placeholder{color:rgba(243,238,230,.4)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:34px}.nav2 .bk{font-size:14px;opacity:.6}.nav2 .bk:hover{opacity:1}
+.bt.cr{--c:#f3eee6;color:var(--dk)}.bt.cr:before{opacity:0}.bt.cr:hover{color:var(--dk)}
+.err{color:#e6a07a;font-size:13px;margin-top:12px;min-height:1em}
+.done{text-align:center;padding:30px 0}.done h3{font:italic 400 40px var(--d)}
+/* footer */
+footer{background:var(--g);text-align:center;padding:90px 0 50px}footer h3{font:400 26px var(--s);margin-bottom:18px}footer .bt{--bb:var(--g)}
+.soc{display:flex;gap:22px;justify-content:center;margin:46px 0 34px;font-size:13px}
+footer small{display:block;color:var(--mut);font-size:12px;line-height:2}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--e),transform 1s var(--e)}.rv.in{opacity:1;transform:none}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:54px;height:54px;border-radius:50%;background:#1f1712;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}.wa svg{width:24px;height:24px;fill:#fff}
+@media(max-width:980px){.sec,.pj{grid-template-columns:1fr 1fr}.sv{grid-template-columns:1fr 1fr}.sv>div{border-bottom:1px solid var(--line)}.wg,.jr{grid-template-columns:1fr 1fr}.pr,.lfg,.db{grid-template-columns:1fr}.pr aside{position:static}}
+@media(max-width:680px){.nl a:not(.cta){display:none}.w{padding:0 20px}nav{padding:0 20px}.hc{left:20px;right:20px}.tags{display:none}.duo,.sv,.wg,.jr,.two{grid-template-columns:1fr}.sec{grid-template-columns:1fr 1fr;gap:10px}.pj{gap:14px}.sv>div{min-height:0;border-right:0}.db>div{padding:32px 24px}.fm{padding:24px}.fb{height:90vh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<nav id="nav"><a href="#" class="logo"><img src="../assets/mark.svg" alt=""><span>NEOARCHIS<br><small>DESIGN + BUILD</small></span></a>
+<div class="nl"><a href="#build">Design + Build</a><a href="#services">Services</a><a href="#process">Process</a><a href="#founder">Studio</a><a href="#start" class="bt lt cta"><span>Start a project</span></a></div></nav>
+
+<header class="hero" id="top">
+ <div class="sl on"><img src="../assets/courtyard-hero.webp" alt=""></div>
+ <div class="sl"><img src="../assets/threshold.webp" alt=""></div>
+ <div class="sl"><img src="../assets/timber-light.webp" alt=""></div>
+ <div class="sl"><img src="../assets/living.webp" alt=""></div>
+ <div class="tags"><b class="on">Workplace</b><b>Commercial</b><b>Hospitality</b><b>Residential</b></div>
+ <div class="hc"><h1>We design it.<br>Then we <em>build it.</em></h1>
+ <p>Architecture, interiors and on-site execution from one accountable studio, for workplaces, commercial spaces, hospitality and homes.</p>
+ <a href="#build" class="bt lt"><span>See how we work</span></a></div>
+ <div class="down"></div>
+</header>
+
+<section class="pad"><div class="w">
+ <p class="k rv">01 — The studio</p>
+ <p class="stmt" id="stmt" style="margin-top:26px">Most studios hand you a drawing and walk away. Neoarchis stays. We design the space, document every detail, buy the materials, run the site and hand you the keys, so the place you approved is the place you get.</p>
+ <div class="duo">
+  <div class="rv"><b>1 team</b><p>Architects, interior designers and site engineers working on one brief, under one roof.</p></div>
+  <div class="rv"><b>1 contract</b><p>One point of accountability for design, cost, timeline and quality, not five vendors pointing at each other.</p></div>
+  <div class="rv"><b>Sketch → keys</b><p>From the first conversation to final handover, nothing gets lost between teams.</p></div>
+ </div>
+</div></section>
+
+<section class="fb"><div class="bg" data-px=".18" style="background-image:url(../assets/threshold.webp)"></div>
+ <div class="w"><p class="k" style="color:#e8c39e">02 — Where we work</p><h2 style="margin-top:16px">Spaces that have to <em style="color:#f3d3ad">perform</em>, not just photograph well.</h2>
+ <p>Offices that run every day, restaurants that turn tables, showrooms that sell, homes that last. We design for how a space works, then build it to hold up.</p>
+ <a href="#sectors" class="bt lt"><span>Our sectors</span></a></div>
+</section>
+
+<section class="pad" id="sectors"><div class="w">
+ <div class="sh rv"><svg viewBox="0 0 40 40"><path d="M6 32 20 8l14 24z"/><path d="M13 32V20h14v12"/></svg><h2>Sectors</h2><p class="lead" style="margin-inline:auto">Commercial first, residential always. Every sector gets the same design + build discipline.</p></div>
+ <div class="sec">
+  <a class="sc rv" href="#start"><div class="bg" style="background-image:url(../assets/light-wall.webp)"></div><span class="n">01</span><div><h3>Corporate & Workplace</h3><p>Offices, fit-outs, managed workspaces</p></div></a>
+  <a class="sc rv" href="#start"><div class="bg" style="background-image:url(../assets/timber-light.webp)"></div><span class="n">02</span><div><h3>Commercial & Retail</h3><p>Showrooms, retail, mixed-use</p></div></a>
+  <a class="sc rv" href="#start"><div class="bg" style="background-image:url(../assets/courtyard-warm.webp)"></div><span class="n">03</span><div><h3>Hospitality & Restaurants</h3><p>Cafés, restaurants, boutique stays</p></div></a>
+  <a class="sc rv" href="#start"><div class="bg" style="background-image:url(../assets/courtyard.webp)"></div><span class="n">04</span><div><h3>Premium Residential</h3><p>Villas, residences, turnkey homes</p></div></a>
+ </div>
+</div></section>
+
+<section class="pad cb" id="build"><div class="w">
+ <p class="k">03 — Design + Build</p>
+ <h2 style="margin-top:18px;max-width:900px">We don't stop at the drawing. <em>That's where we start building.</em></h2>
+ <div class="db">
+  <div class="rv"><h3>We design</h3><p>Ideas shaped around your people, your brand and your budget.</p>
+   <ul><li>Architecture & planning<i>A</i></li><li>Interior design<i>B</i></li><li>Façade & elevation<i>C</i></li><li>Material & detail selection<i>D</i></li><li>Working drawings & BOQ<i>E</i></li></ul></div>
+  <div class="rv"><h3>We build</h3><p>The same team carries it onto site and stays until handover.</p>
+   <ul><li>Procurement & vendors<i>F</i></li><li>Civil, MEP & fit-out execution<i>G</i></li><li>Site supervision & quality<i>H</i></li><li>Cost & timeline control<i>I</i></li><li>Snagging & handover<i>J</i></li></ul></div>
+ </div>
+ <div class="one rv"><p>One team. <span>One contract.</span> One timeline.</p><a href="#start" class="bt cr"><span>Talk to us about your project</span></a></div>
+</div></section>
+
+<section class="pad" id="services"><div class="w">
+ <div class="sh rv"><svg viewBox="0 0 40 40"><rect x="7" y="7" width="26" height="26"/><path d="M7 20h26M20 7v26"/></svg><h2>Services</h2><p class="lead" style="margin-inline:auto">Take one, or let us run all four as a single process.</p></div>
+ <div class="sv">
+  <div class="rv"><svg viewBox="0 0 44 44"><path d="M6 38 22 8l16 30z"/><path d="M14 38V26h16v12"/></svg><h3>Architecture</h3><p>Buildings planned around site, light and the way people move.</p><ul><li>Commercial buildings</li><li>Villas & residences</li><li>Façade & elevation</li></ul></div>
+  <div class="rv"><svg viewBox="0 0 44 44"><rect x="6" y="10" width="32" height="26"/><path d="M6 24h14v12M28 16v8"/></svg><h3>Interior Design</h3><p>Workplaces, restaurants and homes resolved down to the last detail.</p><ul><li>Corporate interiors</li><li>Hospitality</li><li>Luxury residential</li></ul></div>
+  <div class="rv"><svg viewBox="0 0 44 44"><path d="M8 36h28M12 36V18l10-8 10 8v18"/><path d="M18 36V26h8v10"/></svg><h3>Design + Build</h3><p>Turnkey delivery: we design it, procure it, build it and hand it over.</p><ul><li>Office fit-outs</li><li>Commercial execution</li><li>Turnkey homes</li></ul></div>
+  <div class="rv"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="15"/><path d="M22 12v10l7 5"/></svg><h3>Project Management (PMC)</h3><p>Already have a design? We run the project for you: cost, contractors and quality.</p><ul><li>BOQ & cost control</li><li>Contractor management</li><li>Site supervision</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="bg" data-px=".22" style="background-image:url(../assets/forest-window.webp)"></div><h2 class="rv">Design with intention. Build with precision.</h2></section>
+
+<section class="pad" id="process"><div class="w pr">
+ <aside><p class="k">04 — Process</p><h2 style="margin-top:16px">Six stages.<br><em>One team</em> throughout.</h2><p class="lead" style="margin-top:20px">Most projects change hands three or four times. Ours don't. The people who draw it are the people who build it.</p></aside>
+ <div>
+  <div class="st"><b>01</b><div><h3>Understanding & Discovery</h3><p>Brief, site, people, budget and timeline, understood before the first line is drawn.</p><small>Design</small></div></div>
+  <div class="st"><b>02</b><div><h3>Concept & Design Development</h3><p>Layouts, visualisation and material direction that turn requirements into a clear idea.</p><small>Design</small></div></div>
+  <div class="st"><b>03</b><div><h3>Technical Development</h3><p>Working drawings, details and specifications precise enough to price and build without guesswork.</p><small>Design → Build</small></div></div>
+  <div class="st"><b>04</b><div><h3>Planning & Cost Management</h3><p>BOQ, vendor selection and a schedule everyone agrees to, before work starts on site.</p><small>Build</small></div></div>
+  <div class="st"><b>05</b><div><h3>Execution & Site Coordination</h3><p>Our team on site, managing contractors, procurement and quality every day.</p><small>Build</small></div></div>
+  <div class="st"><b>06</b><div><h3>Quality Control & Handover</h3><p>Snagging, finishing and a clean handover of a space that works on day one.</p><small>Build</small></div></div>
+ </div>
+</div></section>
+
+<section class="why pad"><div class="w">
+ <div class="sh rv"><svg viewBox="0 0 40 40"><path d="M20 6 34 20 20 34 6 20z"/></svg><h2>Why Neoarchis</h2></div>
+ <div class="wg">
+  <div class="rv"><b>01</b><h3>Design-led approach</h3><p>Spatial intelligence, aesthetics, function and context guide every decision.</p></div>
+  <div class="rv"><b>02</b><h3>Integrated design + build</h3><p>Design, procurement, construction and execution under one accountable team.</p></div>
+  <div class="rv"><b>03</b><h3>Precision in execution</h3><p>Drawings, materials and details carried accurately from paper onto site.</p></div>
+  <div class="rv"><b>04</b><h3>Professional PMC</h3><p>Project monitoring, contractor coordination, quality control, cost and timeline tracking.</p></div>
+  <div class="rv"><b>05</b><h3>Material & detail intelligence</h3><p>Thoughtful material selection, technical detailing and finish coordination.</p></div>
+  <div class="rv"><b>06</b><h3>Technology-enabled workflows</h3><p>In-house digital tools, including rdash, give you clear visibility of your project.</p></div>
+ </div>
+</div></section>
+
+<section id="founder">
+ <div class="fo-img"><div class="bg" data-px=".15" style="background-image:url(../assets/light-wall.webp)"></div></div>
+ <div class="w">
+  <div class="q rv"><svg viewBox="0 0 44 30"><path d="M0 30V17C0 6 6 1 16 0v6c-5 1-8 4-8 10h8v14zm24 0V17C24 6 30 1 40 0v6c-5 1-8 4-8 10h8v14z"/></svg>
+   <blockquote>An idea is only as good as the building it becomes. We set up Neoarchis so the people who design a space stay responsible for how it's built.</blockquote>
+   <cite>[Founder name]<small>Founder & Principal Architect, Neoarchis</small></cite></div>
+  <p class="fo-bio rv">[Founder bio, 2–3 lines from the client: background, years of practice, what they believe about design and building.]</p>
+
+  <div class="pw" id="work">
+   <div class="pw-h rv"><div><h3>Selected past work</h3><p>A few projects from the founder's earlier practice, before Neoarchis.</p></div>
+   <div class="tabs" id="tabs"><button class="on" data-f="all">All</button><button data-f="com">Commercial</button><button data-f="hos">Restaurants & Hospitality</button><button data-f="res">Residential</button></div></div>
+   <div class="pj" id="pj"></div>
+  </div>
+ </div>
+ <div style="height:clamp(90px,10vw,150px)"></div>
+</section>
+
+<section class="pad" style="padding-top:0"><div class="w">
+ <div class="sh rv"><svg viewBox="0 0 40 40"><path d="M8 8h24v24H8z"/><path d="M14 16h12M14 22h12M14 28h7"/></svg><h2>Journal</h2></div>
+ <div class="jr">
+  <a href="#" class="rv"><div class="im"><div style="background-image:url(../assets/timber-light.webp)"></div></div><p class="meta">◇ Insight</p><h4>Why design + build saves time on commercial fit-outs →</h4></a>
+  <a href="#" class="rv"><div class="im"><div style="background-image:url(../assets/light-wall.webp)"></div></div><p class="meta">◇ Materials</p><h4>Choosing finishes that survive a busy workplace →</h4></a>
+  <a href="#" class="rv"><div class="im"><div style="background-image:url(../assets/threshold.webp)"></div></div><p class="meta">◇ Process</p><h4>What a BOQ is, and why it protects your budget →</h4></a>
+ </div>
+</div></section>
+
+<section class="lf pad" id="start"><div class="w lfg">
+ <aside><p class="k">05 — Start a project</p><h2 style="margin-top:16px">Tell us what you're <em style="color:#e8c39e">planning.</em></h2>
+ <p>Three quick steps, under a minute. We reply within one working day with next steps and a call time.</p>
+ <ul><li>Free first consultation</li><li>Design only, design + build, or PMC</li><li>Workplaces, commercial, hospitality and homes</li></ul></aside>
+ <form class="fm" id="lead" novalidate>
+  <div class="bar"><i id="pbar"></i></div>
+  <div class="stp on" data-s="1"><p class="k" style="color:#d9a777">Step 1 of 3</p><h3>What are you planning?</h3>
+   <div class="ch" data-n="type"></div>
+   <label class="t">Location</label><input class="fi" name="city" placeholder="City, e.g. Indore"></div>
+  <div class="stp" data-s="2"><p class="k" style="color:#d9a777">Step 2 of 3</p><h3>What do you need from us?</h3>
+   <div class="ch" data-n="need"></div>
+   <label class="t">Approximate area</label><div class="ch" data-n="area"></div>
+   <label class="t">When do you want to start?</label><div class="ch" data-n="when"></div></div>
+  <div class="stp" data-s="3"><p class="k" style="color:#d9a777">Step 3 of 3</p><h3>Where can we reach you?</h3>
+   <div class="two"><input class="fi" name="name" placeholder="Your name" autocomplete="name"><input class="fi" name="phone" placeholder="Phone / WhatsApp" inputmode="tel" autocomplete="tel"></div>
+   <input class="fi" name="email" placeholder="Email (optional)" style="margin-top:14px" autocomplete="email">
+   <input class="fi" name="note" placeholder="Anything else? (optional)" style="margin-top:14px"></div>
+  <div class="stp" data-s="4"><div class="done"><h3>Thank you.</h3><p style="opacity:.7;margin-top:10px">Your enquiry has been sent. We'll be in touch within one working day.</p></div></div>
+  <p class="err" id="err"></p>
+  <div class="nav2" id="fnav"><button type="button" class="bk" id="back" style="visibility:hidden">← Back</button><button type="submit" class="bt cr" id="next"><span>Continue →</span></button></div>
+ </form>
+</div></section>
+
+<footer><div class="w">
+ <h3>Get in touch</h3><a href="#start" class="bt"><span>Start a project</span></a>
+ <h3 style="margin-top:44px">Latest from the studio</h3><a href="https://instagram.com/" class="bt"><span>Follow on Instagram</span></a>
+ <div class="soc"><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div>
+ <small>[Studio address], Indore · hello@neoarchis.com</small><small>© 2026 Neoarchis Design + Build</small>
+</div></footer>
+<a class="wa" id="wab" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+
+<script>
+/* ---- edit these ---- */
+const WA='91XXXXXXXXXX', MAIL='hello@neoarchis.com';
+/* Past projects: drop images into ../assets/projects/ and set img. cat: com | hos | res */
+const PROJECTS=[
+ {cat:'com',title:'Corporate office fit-out',place:'Client, City',img:''},
+ {cat:'com',title:'Retail showroom',place:'Client, City',img:''},
+ {cat:'hos',title:'All-day café and bar',place:'Client, City',img:''},
+ {cat:'hos',title:'Restaurant interiors',place:'Client, City',img:''},
+ {cat:'res',title:'Private residence',place:'Client, City',img:''},
+ {cat:'res',title:'Villa interiors',place:'Client, City',img:''},
+ {cat:'com',title:'Workplace refresh',place:'Client, City',img:''},
+ {cat:'res',title:'Apartment interiors',place:'Client, City',img:''}];
+const OPTS={type:['Office / Workplace','Retail / Showroom','Restaurant / Café','Hotel / Hospitality','Villa / Home','Other'],
+ need:['Design + Build (turnkey)','Design only','Project management (PMC)','Not sure yet'],
+ area:['Under 2,000 sq ft','2,000–10,000 sq ft','10,000+ sq ft','Not sure'],
+ when:['Right away','In 1–3 months','In 3–6 months','Just exploring']};
+/* ------------------- */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// nav
+let ly=0;addEventListener('scroll',()=>{const y=scrollY,n=$('#nav');n.classList.toggle('solid',y>innerHeight*.8);n.classList.toggle('up',y>ly&&y>200);ly=y},{passive:true});
+// hero crossfade
+{const s=$$('.hero .sl'),t=$$('.tags b');let i=0;setInterval(()=>{s[i].classList.remove('on');t[i%t.length].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');t[i%t.length].classList.add('on')},5200)}
+// statement word reveal
+{const p=$('#stmt');p.innerHTML=p.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const sp=$$('#stmt span');
+addEventListener('scroll',()=>{const r=p.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));sp.forEach((s,i)=>s.classList.toggle('on',i/sp.length<k))},{passive:true})}
+// parallax
+const px=$$('[data-px]');function par(){px.forEach(e=>{const r=e.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;e.style.transform=`translate3d(0,${(r.top+r.height/2-innerHeight/2)*-+e.dataset.px}px,0)`});requestAnimationFrame(par)}par();
+// reveals + process
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in','on')}else if(e.target.classList.contains('st'))e.target.classList.remove('on')}),{rootMargin:'0px 0px -12% 0px'});
+$$('.rv,.st').forEach((e,i)=>{e.style.transitionDelay=(e.classList.contains('rv')?(i%4)*80:0)+'ms';io.observe(e)});
+// past work
+const lab={com:'Commercial',hos:'Hospitality',res:'Residential'};
+$('#pj').innerHTML=PROJECTS.map(p=>`<a class="pc" data-c="${p.cat}" href="#"><div class="im">${p.img?`<img src="${p.img}" alt="${p.title}" loading="lazy">`:'<div class="ph"><span>Photo to come</span></div>'}</div><p class="meta">${lab[p.cat]} | ${p.place}</p><h4>${p.title} →</h4></a>`).join('');
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));$$('.pc').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f))};
+// lead form
+$$('.ch[data-n]').forEach(g=>{const n=g.dataset.n,m=n==='need'?'checkbox':'radio';g.innerHTML=OPTS[n].map((o,i)=>`<input type="${m}" name="${n}" id="${n}${i}" value="${o}"><label for="${n}${i}">${o}</label>`).join('')});
+let s=1;const F=$('#lead');
+function show(){$$('.stp').forEach(x=>x.classList.toggle('on',+x.dataset.s===s));$('#pbar').style.width=Math.min(100,s*33.4)+'%';$('#back').style.visibility=s>1&&s<4?'visible':'hidden';$('#next span').textContent=s===3?'Send enquiry':'Continue →';$('#fnav').style.display=s===4?'none':'flex';$('#err').textContent=''}
+const val=n=>[...F.querySelectorAll(`[name=${n}]:checked`)].map(x=>x.value).join(', ');
+F.onsubmit=e=>{e.preventDefault();const er=$('#err');
+ if(s===1&&!val('type'))return er.textContent='Pick what you are planning.';
+ if(s===2&&!val('need'))return er.textContent='Pick at least one option.';
+ if(s===3){const nm=F.name.value.trim(),ph=F.phone.value.replace(/\D/g,'');if(!nm||ph.length<10)return er.textContent='Add your name and a valid phone number.';
+  const msg=`New project enquiry (website)\n\nName: ${nm}\nPhone: ${F.phone.value}\nEmail: ${F.email.value||'-'}\nProject: ${val('type')}\nCity: ${F.city.value||'-'}\nNeeds: ${val('need')}\nArea: ${val('area')||'-'}\nStart: ${val('when')||'-'}\nNote: ${F.note.value||'-'}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');}
+ s++;show()};
+$('#back').onclick=()=>{s--;show()};
+$('#wab').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hi Neoarchis, I would like to discuss a project.')}`;
+</script></body></html>
