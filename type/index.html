@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neoarchis — Type & colour directions</title>
+<style>
+@font-face{font-family:'Archivo';font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../assets/fonts/archivo-latin-wdth-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:100 900;font-display:swap;src:url(../assets/fonts/inter-tight-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-weight:200 800;font-display:swap;src:url(../assets/fonts/newsreader-latin-opsz-normal.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url(../assets/fonts/newsreader-latin-opsz-italic.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(../assets/fonts/manrope-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'GM';font-display:swap;src:url(../assets/fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#0c0c0b;color:#eee;font:15px/1.5 'Inter Tight',sans-serif}img{display:block}
+.top{padding:48px 40px 30px;max-width:1400px;margin:auto}.top h1{font:500 42px/1.05 'Inter Tight';letter-spacing:-.03em}.top p{color:#999;max-width:640px;margin-top:12px}
+.jump{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.jump a{color:#eee;text-decoration:none;border:1px solid #333;padding:9px 16px;border-radius:40px;font-size:13px}
+.dir{margin:30px auto 80px;max-width:1400px;padding:0 40px}
+.lab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:24px 0;border-top:1px solid #2a2a28}
+.lab h2{font:500 30px 'Inter Tight';letter-spacing:-.02em}.lab h2 small{font:12px 'GM';letter-spacing:.14em;color:#888;margin-left:10px;text-transform:uppercase}
+.lab p{color:#999;max-width:620px;margin-top:6px}.sw{display:flex;gap:8px}.sw div{width:84px}.sw i{display:block;height:54px;border-radius:6px;border:1px solid #333}.sw span{display:block;font:10px/1.3 'GM';color:#999;margin-top:6px}
+.rec{display:inline-block;font:11px 'GM';letter-spacing:.12em;text-transform:uppercase;background:#e9d9bf;color:#111;padding:5px 9px;border-radius:30px;margin-left:10px;vertical-align:middle}
+/* frame shared */
+.fr{border-radius:10px;overflow:hidden;background:var(--bg);color:var(--ink)}
+.hero{position:relative;height:78vh;min-height:560px;overflow:hidden;color:var(--hi)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:var(--hf)}
+.hero:after{content:"";position:absolute;inset:0;background:var(--ho)}
+.nav{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:26px 36px}
+.nav b{font:var(--navf);letter-spacing:var(--navls)}.nav div{display:flex;gap:28px;font:var(--linkf);letter-spacing:var(--linkls);text-transform:var(--linktt)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:var(--bp);border-radius:var(--br);background:var(--bb);color:var(--bc);font:var(--bf);letter-spacing:var(--bls);text-transform:var(--btt)}
+.hc{position:absolute;z-index:2;left:36px;right:36px;bottom:40px}
+.ey{font:var(--eyf);letter-spacing:var(--eyls);text-transform:uppercase;color:var(--ac2)}
+.h1{font:var(--h1f);letter-spacing:var(--h1ls);text-transform:var(--h1tt);margin:18px 0 22px;font-stretch:var(--h1st)}
+.h1 em{font:var(--emf);color:var(--emc);font-stretch:var(--h1st)}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}.row p{max-width:430px;font:var(--bodyf);opacity:.85}
+.body{padding:90px 36px}
+.st{font:var(--stf);letter-spacing:var(--stls);text-transform:var(--sttt);max-width:1150px;font-stretch:var(--h1st)}.st em{font:var(--emf2);color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:70px;border-top:1px solid var(--ln);padding-top:26px}
+.stats b{display:block;font:var(--numf);letter-spacing:-.03em;font-stretch:var(--h1st);color:var(--ink)}.stats p{font:var(--bodyf);color:var(--mut);margin-top:8px;max-width:280px}
+.svc{margin-top:80px;border-top:1px solid var(--ln)}
+.svc a{display:grid;grid-template-columns:70px 1fr 1fr 40px;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--ln);color:inherit;text-decoration:none}
+.svc small{font:var(--eyf);color:var(--ac);letter-spacing:.1em}.svc h3{font:var(--h3f);letter-spacing:var(--h3ls);text-transform:var(--h3tt);font-stretch:var(--h1st)}.svc p{font:var(--bodyf);color:var(--mut)}
+.band{background:var(--b2);color:var(--b2i);padding:80px 36px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.band h4{font:var(--h3f);font-size:clamp(34px,3.6vw,58px);letter-spacing:var(--h3ls);text-transform:var(--h3tt);font-stretch:var(--h1st);line-height:1}.band h4 em{font:var(--emf2);font-size:1em;color:var(--ac2)}
+.band p{font:var(--bodyf);opacity:.75;margin-top:18px;max-width:440px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--ir)}
+.cards small{display:block;font:var(--eyf);letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-top:10px}.cards h5{font:var(--cardf);margin-top:2px;font-stretch:var(--h1st)}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:40px 36px;border-top:1px solid var(--ln);font:var(--bodyf);color:var(--mut)}.spec b{display:block;color:var(--ink);font:var(--specf);font-stretch:var(--h1st);margin-bottom:6px}
+/* ---------- A: MONOLITH ---------- */
+.A{--bg:#e6e2db;--ink:#1a1a18;--mut:rgba(26,26,24,.6);--ln:rgba(26,26,24,.16);--ac:#8b6a46;--ac2:#d8b98f;--hi:#f1eee8;--hf:grayscale(.15) contrast(1.05) brightness(.7);--ho:linear-gradient(180deg,rgba(20,20,18,.45),transparent 35%,rgba(20,20,18,.75));
+--b2:#1a1a18;--b2i:#ece8e1;--ir:2px;
+--navf:600 15px 'Archivo';--navls:.28em;--linkf:500 12px 'Archivo';--linkls:.16em;--linktt:uppercase;
+--bp:15px 26px;--br:0;--bb:#f1eee8;--bc:#1a1a18;--bf:600 12px 'Archivo';--bls:.16em;--btt:uppercase;
+--eyf:500 11px 'Archivo';--eyls:.22em;--h1f:700 clamp(56px,8.6vw,150px)/.88 'Archivo';--h1ls:-.02em;--h1tt:uppercase;--h1st:118%;--emf:700 1em/.88 'Archivo';--emc:#d8b98f;
+--bodyf:400 16px/1.6 'Inter Tight';--stf:600 clamp(30px,3.6vw,58px)/1.02 'Archivo';--stls:-.02em;--sttt:uppercase;--emf2:600 1em 'Archivo';
+--numf:700 clamp(54px,5.6vw,92px)/1 'Archivo';--h3f:700 clamp(34px,4.4vw,74px)/.95 'Archivo';--h3ls:-.02em;--h3tt:uppercase;--cardf:600 18px 'Archivo';--specf:700 28px 'Archivo'}
+/* ---------- B: ATELIER ---------- */
+.B{--bg:#efe9df;--ink:#2b1f18;--mut:rgba(43,31,24,.62);--ln:rgba(43,31,24,.15);--ac:#a2653c;--ac2:#e2b88f;--hi:#f6efe4;--hf:sepia(.18) brightness(.72);--ho:linear-gradient(180deg,rgba(35,24,17,.4),transparent 35%,rgba(35,24,17,.78));
+--b2:#4a4a36;--b2i:#efe9df;--ir:200px 200px 4px 4px;
+--navf:500 22px 'Newsreader';--navls:.02em;--linkf:400 14px 'Manrope';--linkls:0;--linktt:none;
+--bp:14px 26px;--br:40px;--bb:#efe9df;--bc:#2b1f18;--bf:500 14px 'Manrope';--bls:0;--btt:none;
+--eyf:500 12px 'Manrope';--eyls:.18em;--h1f:300 clamp(58px,8.4vw,148px)/.92 'Newsreader';--h1ls:-.035em;--h1tt:none;--h1st:100%;--emf:italic 300 1em/.92 'Newsreader';--emc:#e2b88f;
+--bodyf:400 16px/1.65 'Manrope';--stf:300 clamp(34px,4.2vw,70px)/1.08 'Newsreader';--stls:-.025em;--sttt:none;--emf2:italic 300 1em 'Newsreader';
+--numf:300 clamp(60px,6vw,100px)/1 'Newsreader';--h3f:300 clamp(40px,5vw,84px)/.95 'Newsreader';--h3ls:-.03em;--h3tt:none;--cardf:400 22px 'Newsreader';--specf:300 34px 'Newsreader'}
+/* ---------- C: GALLERY ---------- */
+.C{--bg:#f4f3ef;--ink:#111110;--mut:rgba(17,17,16,.55);--ln:rgba(17,17,16,.12);--ac:#b04e2c;--ac2:#f0a27f;--hi:#fff;--hf:brightness(.78) contrast(1.05);--ho:linear-gradient(180deg,rgba(0,0,0,.3),transparent 40%,rgba(0,0,0,.6));
+--b2:#b04e2c;--b2i:#fff;--ir:0;
+--navf:500 17px 'Inter Tight';--navls:-.02em;--linkf:400 14px 'Inter Tight';--linkls:-.01em;--linktt:none;
+--bp:13px 22px;--br:0;--bb:#fff;--bc:#111;--bf:500 14px 'Inter Tight';--bls:-.01em;--btt:none;
+--eyf:500 12px 'Inter Tight';--eyls:.02em;--h1f:300 clamp(60px,9vw,160px)/.9 'Inter Tight';--h1ls:-.065em;--h1tt:none;--h1st:100%;--emf:300 1em/.9 'Inter Tight';--emc:#f0a27f;
+--bodyf:400 16px/1.55 'Inter Tight';--stf:300 clamp(34px,4.2vw,70px)/1.06 'Inter Tight';--stls:-.05em;--sttt:none;--emf2:300 1em 'Inter Tight';
+--numf:200 clamp(64px,6.6vw,110px)/1 'Inter Tight';--h3f:300 clamp(40px,5vw,86px)/.95 'Inter Tight';--h3ls:-.055em;--h3tt:none;--cardf:500 17px 'Inter Tight';--specf:300 34px 'Inter Tight'}
+.C .ey{text-transform:none}
+@media(max-width:800px){.top,.dir{padding-left:16px;padding-right:16px}.stats,.cards,.spec{grid-template-columns:1fr}.band{grid-template-columns:1fr}.svc a{grid-template-columns:40px 1fr}.svc p{grid-column:2}.nav div{display:none}.sw div{width:60px}}
+</style></head><body>
+<div class="top"><h1>Neoarchis — three type & colour directions</h1><p>Same content, same photos, three different systems. Each block shows the hero, a statement, services, a dark band and the project cards. Pick one, or mix a typeface from one with the palette of another.</p>
+<div class="jump"><a href="#A">A · Monolith</a><a href="#B">B · Atelier</a><a href="#C">C · Gallery</a></div></div>
+<div id="dirs"></div>
+<script>
+const D=[
+ {id:'A',name:'Monolith',rec:true,fonts:'Archivo Expanded + Inter Tight',desc:'Wide, engineered capitals that feel like signage on a building site. Reads as "we build", strongest for corporate and commercial clients. Concrete, graphite and bronze.',
+  sw:[['#e6e2db','Concrete'],['#1a1a18','Graphite'],['#8b6a46','Bronze'],['#d8b98f','Brass'],['#f1eee8','Limestone']],
+  h1:'Design.<br>Build. <em>Deliver.</em>',st:'Most studios hand you a drawing and walk away. <em>We stay until you hold the keys.</em>'},
+ {id:'B',name:'Atelier',fonts:'Newsreader (light + italic) + Manrope',desc:'A refined book serif with a soft italic: warm, crafted, quietly luxurious. Closest to the current look but calmer and more legible. Limestone, walnut, olive and clay.',
+  sw:[['#efe9df','Limestone'],['#2b1f18','Walnut'],['#4a4a36','Olive'],['#a2653c','Clay'],['#e2b88f','Sand']],
+  h1:'We design it.<br><em>Then we build it.</em>',st:'Most studios hand you a drawing and walk away. Neoarchis <em>stays</em>, until you hold the keys.'},
+ {id:'C',name:'Gallery',fonts:'Inter Tight only (light 300, tight tracking)',desc:'Swiss minimal: one typeface, very large and very light, lots of white space, one strong accent. Feels like an international practice. Paper, ink and a terracotta pulled from the American Chase columns.',
+  sw:[['#f4f3ef','Paper'],['#111110','Ink'],['#b04e2c','Terracotta'],['#f0a27f','Blush'],['#8a8a86','Stone']],
+  h1:'We design it.<br>Then we <em>build it.</em>',st:'Most studios hand you a drawing and walk away. Neoarchis stays — <em>from first sketch to final handover.</em>'}];
+const P='../assets/projects/ac-';
+document.getElementById('dirs').innerHTML=D.map(d=>`
+<section class="dir" id="${d.id}"><div class="lab"><div><h2>${d.id} · ${d.name}${d.rec?'<span class="rec">Recommended</span>':''}<small>${d.fonts}</small></h2><p>${d.desc}</p></div>
+<div class="sw">${d.sw.map(s=>`<div><i style="background:${s[0]}"></i><span>${s[1]}<br>${s[0]}</span></div>`).join('')}</div></div>
+<div class="fr ${d.id}">
+ <div class="hero"><img src="../assets/courtyard-hero.webp" alt=""><div class="nav"><b>NEOARCHIS</b><div><span>Design + Build</span><span>Services</span><span>Sectors</span><span>Studio</span></div><span class="btn">Start a project →</span></div>
+  <div class="hc"><p class="ey">Architecture · Interiors · Design + Build · PMC</p><h2 class="h1">${d.h1}</h2>
+  <div class="row"><p>One studio for workplaces, commercial spaces, hospitality and homes, from the first sketch to the day we hand you the keys.</p><span class="btn">See how we work →</span></div></div></div>
+ <div class="body"><p class="ey" style="color:var(--ac)">01 — The studio</p><p class="st" style="margin-top:26px">${d.st}</p>
+  <div class="stats"><div><b>04</b><p>Disciplines in-house: architecture, interiors, execution and PMC.</p></div><div><b>01</b><p>Contract and one accountable team for cost, quality and time.</p></div><div><b>06</b><p>Stages from discovery to handover, no handoffs between firms.</p></div></div>
+  <div class="svc"><a><small>01</small><h3>Architecture</h3><p>Commercial buildings, villas and residences, planned around site, light and budget.</p><span>↗</span></a><a><small>03</small><h3>Design + Build</h3><p>Turnkey delivery: we design it, procure it, build it and hand it over.</p><span>↗</span></a></div></div>
+ <div class="band"><div><p class="ey">Design + Build</p><h4 style="margin-top:16px">We don't stop at the drawing. <em>That's where we start building.</em></h4><p>One team. One contract. One timeline.</p></div>
+  <div class="cards"><div><img src="${P}lobby.webp" alt=""><small>Commercial</small><h5>Reception & arrival</h5></div><div><img src="${P}collab.webp" alt=""><small>Workplace</small><h5>Collaboration hub</h5></div><div><img src="${P}amphitheatre.webp" alt=""><small>Breakout</small><h5>Amphitheatre</h5></div></div></div>
+ <div class="spec"><div><b>Aa Display</b>Headlines, numbers, section titles.</div><div><b style="font:var(--bodyf);font-size:22px;color:var(--ink)">Aa Body text</b>Paragraphs, forms and buttons. Set at 16–17px for easy reading.</div><div><b style="font:var(--eyf);font-size:14px;letter-spacing:var(--eyls);text-transform:uppercase;color:var(--ac)">Labels & eyebrows</b>Small caps for section numbers and tags.</div></div>
+</div></section>`).join('');
+</script></body></html>
