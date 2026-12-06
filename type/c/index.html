@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neoarchis — Gallery direction, explored</title>
+<style>
+@font-face{font-family:'Inter Tight';font-weight:100 900;font-display:swap;src:url(../../assets/fonts/inter-tight-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url(../../assets/fonts/newsreader-latin-opsz-italic.woff2) format('woff2')}
+@font-face{font-family:'GM';font-display:swap;src:url(../../assets/fonts/geist-mono-latin-400-normal.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#0c0c0b;color:#eee;font:15px/1.5 'Inter Tight',sans-serif}img{display:block;max-width:100%}
+.top{padding:48px 40px 20px;max-width:1440px;margin:auto}.top h1{font:400 44px/1.05 'Inter Tight';letter-spacing:-.04em}.top p{color:#999;max-width:700px;margin-top:12px}
+.jump{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.jump a{color:#eee;text-decoration:none;border:1px solid #333;padding:9px 16px;border-radius:40px;font-size:13px}
+.dir{margin:30px auto 90px;max-width:1440px;padding:0 40px}
+.lab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding:24px 0}
+.lab h2{font:400 30px 'Inter Tight';letter-spacing:-.03em}.lab h2 small{font:11px 'GM';letter-spacing:.14em;color:#888;margin-left:12px;text-transform:uppercase}
+.lab p{color:#9a9a96;max-width:640px;margin-top:6px}.lab ul{color:#9a9a96;margin:8px 0 0 18px;font-size:14px}
+.sw{display:flex;gap:6px}.sw div{width:74px}.sw i{display:block;height:48px;border:1px solid #333}.sw span{display:block;font:10px/1.3 'GM';color:#999;margin-top:6px}
+.rec{display:inline-block;font:10px 'GM';letter-spacing:.12em;text-transform:uppercase;background:#f4f3ef;color:#111;padding:5px 9px;margin-left:10px;vertical-align:middle}
+.fr{overflow:hidden;background:var(--bg);color:var(--ink);font:400 16px/1.55 'Inter Tight'}
+.ac{color:var(--ac)}.mut{color:var(--mut)}
+.mono{font:11px/1.4 'GM';letter-spacing:.08em;text-transform:uppercase}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 34px;font-size:14px;letter-spacing:-.01em}
+.nav b{font-weight:500;font-size:17px;letter-spacing:-.02em}.nav b sup{font:9px 'GM';letter-spacing:.1em;margin-left:6px;color:var(--mut)}.nav div{display:flex;gap:26px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:12px 20px;background:var(--btn);color:var(--btnc);font-size:14px;font-weight:500}
+.h1{font:300 clamp(60px,8.6vw,156px)/.88 'Inter Tight';letter-spacing:-.065em}
+.h2{font:300 clamp(40px,4.6vw,80px)/.98 'Inter Tight';letter-spacing:-.055em}
+.it{font:italic 300 1.02em 'Newsreader';letter-spacing:-.02em}
+.p{max-width:420px;color:var(--mut)}
+.ln{border-top:1px solid var(--ln)}
+.g12{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.stat b{display:block;font:200 clamp(64px,6.4vw,112px)/1 'Inter Tight';letter-spacing:-.06em}.stat p{color:var(--mut);font-size:14px;margin-top:6px;max-width:260px}
+.svc a{display:grid;grid-template-columns:70px 1fr 1fr 30px;gap:20px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ln);color:inherit;text-decoration:none}
+.svc h3{font:300 clamp(36px,4vw,68px)/1 'Inter Tight';letter-spacing:-.055em}.svc p{color:var(--mut);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.cards img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cards small{display:block;margin-top:10px;color:var(--mut)}.cards h5{font-weight:500;font-size:16px;letter-spacing:-.02em}
+/* ---- C1 Gallery (base) ---- */
+.c1{--bg:#f4f3ef;--ink:#111110;--mut:rgba(17,17,16,.55);--ln:rgba(17,17,16,.14);--ac:#b04e2c;--btn:#111;--btnc:#fff}
+.c1 .hero{position:relative;height:84vh;min-height:600px;color:#fff}.c1 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72)}
+.c1 .hero .nav{position:relative;z-index:2}.c1 .hero .in{position:absolute;z-index:2;left:34px;right:34px;bottom:34px}
+.c1 .hero .btn{--btn:#fff;--btnc:#111}
+/* ---- C2 Split / warm editorial ---- */
+.c2{--bg:#f1ede5;--ink:#171411;--mut:rgba(23,20,17,.56);--ln:rgba(23,20,17,.14);--ac:#a9482a;--btn:#171411;--btnc:#f1ede5}
+.c2 .hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:84vh}.c2 .hero .l{display:flex;flex-direction:column;justify-content:space-between;padding:0 34px 34px}.c2 .hero .l .nav{padding:24px 0}
+.c2 .hero .r{position:relative}.c2 .hero .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c2 .hero .r .cap{position:absolute;left:18px;bottom:18px;background:var(--bg);padding:8px 12px}
+/* ---- C3 Drawing sheet ---- */
+.c3{--bg:#f3f2ee;--ink:#121212;--mut:rgba(18,18,18,.55);--ln:rgba(18,18,18,.18);--ac:#d4541c;--btn:#d4541c;--btnc:#fff}
+.c3 .sheet{margin:0 34px;border-left:1px solid var(--ln);border-right:1px solid var(--ln);position:relative}
+.c3 .grid-bg{background-image:linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:calc(100%/12) 100%}
+.c3 .hero{position:relative;padding:40px 0 0}.c3 .hero .frame{position:relative;margin-top:40px;height:58vh;min-height:420px}
+.c3 .hero .frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.05)}
+.c3 .tick{position:absolute;font:10px 'GM';letter-spacing:.08em;color:var(--mut)}
+.c3 .tb{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;border-top:1px solid var(--ink);border-bottom:1px solid var(--ln)}.c3 .tb>div{padding:14px 16px;border-right:1px solid var(--ln)}.c3 .tb>div:last-child{border:0}
+.c3 .tb b{display:block;font-weight:500;font-size:14px;margin-top:4px}
+.c3 .dim{position:absolute;left:0;right:0;top:-18px;height:10px;border-left:1px solid var(--ac);border-right:1px solid var(--ac)}.c3 .dim:after{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--ac)}
+/* ---- C4 Night ---- */
+.c4{--bg:#0f0f0e;--ink:#efede8;--mut:rgba(239,237,232,.55);--ln:rgba(239,237,232,.14);--ac:#e0794f;--btn:#efede8;--btnc:#0f0f0e}
+.c4 .hero{position:relative;height:88vh;min-height:620px;overflow:hidden}
+.c4 .hero .im{position:absolute;right:34px;top:96px;width:42%;height:62%}.c4 .hero .im img{width:100%;height:100%;object-fit:cover}
+.c4 .hero .in{position:absolute;left:34px;right:34px;bottom:34px}.c4 .h1{font-size:clamp(70px,11vw,200px)}
+.pad{padding:80px 34px}
+@media(max-width:860px){.top,.dir{padding-left:14px;padding-right:14px}.c2 .hero{grid-template-columns:1fr}.c2 .hero .r{height:50vh}.cards{grid-template-columns:1fr 1fr}.g12>*{grid-column:1/-1!important}.svc a{grid-template-columns:40px 1fr}.svc p{grid-column:2}.nav div{display:none}.c4 .hero .im{width:60%}.c3 .tb{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="top"><h1>Direction C — Gallery, explored four ways</h1>
+<p>One typeface (Inter Tight), very light at large sizes, a strict grid, lots of air, one accent. Each version keeps that system and changes one thing: the hero layout, the accent, the detailing or the mood. You can also mix them, for example C3's drawing-sheet details with C1's hero.</p>
+<div class="jump"><a href="#c1">C1 · Gallery</a><a href="#c2">C2 · Split editorial</a><a href="#c3">C3 · Drawing sheet</a><a href="#c4">C4 · Night</a></div></div>
+
+<!-- C1 -->
+<section class="dir" id="c1"><div class="lab"><div><h2>C1 · Gallery<small>The base</small></h2><p>Full-bleed photo, huge light headline, terracotta used only for the words that matter. Calm and international.</p></div>
+<div class="sw"><div><i style="background:#f4f3ef"></i><span>Paper<br>#F4F3EF</span></div><div><i style="background:#111110"></i><span>Ink<br>#111110</span></div><div><i style="background:#b04e2c"></i><span>Terracotta<br>#B04E2C</span></div><div><i style="background:#8a8a86"></i><span>Stone<br>#8A8A86</span></div></div></div>
+<div class="fr c1">
+ <div class="hero"><img src="../../assets/courtyard-hero.webp" alt=""><div class="nav"><b>Neoarchis<sup>D+B</sup></b><div><span>Design + Build</span><span>Services</span><span>Sectors</span><span>Studio</span></div><span class="btn">Start a project</span></div>
+  <div class="in"><p class="mono" style="opacity:.8">Architecture, interiors, design + build, PMC</p><h2 class="h1" style="margin:18px 0 26px">We design it.<br>Then we <span style="color:#f0a27f">build it.</span></h2>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap"><p style="max-width:420px;opacity:.85">One studio for workplaces, commercial spaces, hospitality and homes, from the first sketch to the day we hand you the keys.</p><span class="btn">See how we work →</span></div></div></div>
+ <div class="pad"><div class="g12"><p class="mono mut" style="grid-column:1/3">01 Studio</p><p class="h2" style="grid-column:3/13">Most studios hand you a drawing and walk away. Neoarchis stays, <span class="ac">from first sketch to final handover.</span></p></div>
+  <div class="g12 ln" style="margin-top:70px;padding-top:24px"><div class="stat" style="grid-column:3/6"><b>4</b><p>Disciplines in-house</p></div><div class="stat" style="grid-column:6/9"><b>1</b><p>Contract, one accountable team</p></div><div class="stat" style="grid-column:9/12"><b>6</b><p>Stages, no handoffs between firms</p></div></div></div>
+</div></section>
+
+<!-- C2 -->
+<section class="dir" id="c2"><div class="lab"><div><h2>C2 · Split editorial<small>Warmer, with one serif accent</small><span class="rec">My pick</span></h2>
+<p>Text on paper on the left, photo on the right, like a magazine spread. Adds a single italic serif for emphasis so it feels crafted, not cold. Warmer paper, deeper terracotta.</p></div>
+<div class="sw"><div><i style="background:#f1ede5"></i><span>Warm paper<br>#F1EDE5</span></div><div><i style="background:#171411"></i><span>Espresso ink<br>#171411</span></div><div><i style="background:#a9482a"></i><span>Terracotta<br>#A9482A</span></div><div><i style="background:#d9cfc0"></i><span>Plaster<br>#D9CFC0</span></div></div></div>
+<div class="fr c2">
+ <div class="hero"><div class="l"><div class="nav"><b>Neoarchis<sup>D+B</sup></b><div><span>Work</span><span>Services</span><span>Studio</span></div></div>
+  <div><p class="mono ac">Design + Build studio · Indore</p><h2 class="h1" style="margin:20px 0 28px">We design it. Then we <span class="it ac">build</span> it.</h2>
+  <p class="p">One studio for workplaces, commercial spaces, hospitality and homes, from the first sketch to the day we hand you the keys.</p>
+  <div style="display:flex;gap:14px;margin-top:28px"><span class="btn">Start a project</span><span class="btn" style="background:transparent;color:var(--ink);border:1px solid var(--ln)">Our process</span></div></div>
+  <div class="ln" style="display:flex;gap:40px;padding-top:16px"><span class="mono mut">Workplace</span><span class="mono mut">Commercial</span><span class="mono mut">Hospitality</span><span class="mono mut">Residential</span></div></div>
+  <div class="r"><img src="../../assets/projects/ac-collab-2.webp" alt=""><span class="cap mono">Collaboration hub · Corporate office</span></div></div>
+ <div class="pad"><div class="g12"><p class="mono mut" style="grid-column:1/3">02 Services</p><div style="grid-column:3/13" class="svc">
+  <a><span class="mono ac">01</span><h3>Architecture</h3><p>Commercial buildings, villas and residences.</p><span>↗</span></a>
+  <a><span class="mono ac">02</span><h3>Interiors</h3><p>Corporate, hospitality and luxury residential.</p><span>↗</span></a>
+  <a><span class="mono ac">03</span><h3>Design + <span class="it">Build</span></h3><p>We design it, procure it, build it, hand it over.</p><span>↗</span></a>
+  <a><span class="mono ac">04</span><h3>PMC</h3><p>Your design, our management on site.</p><span>↗</span></a></div></div></div>
+</div></section>
+
+<!-- C3 -->
+<section class="dir" id="c3"><div class="lab"><div><h2>C3 · Drawing sheet<small>Technical, construction-led</small></h2>
+<p>The site reads like an architect's drawing: a visible column grid, title-block info bars, dimension lines and a site-safety orange accent. Says "we build" most directly, and suits the commercial push.</p></div>
+<div class="sw"><div><i style="background:#f3f2ee"></i><span>Drafting paper<br>#F3F2EE</span></div><div><i style="background:#121212"></i><span>Pencil<br>#121212</span></div><div><i style="background:#d4541c"></i><span>Site orange<br>#D4541C</span></div><div><i style="background:#c9c7c0"></i><span>Concrete<br>#C9C7C0</span></div></div></div>
+<div class="fr c3"><div class="sheet grid-bg">
+ <div class="nav" style="padding:22px 16px;background:var(--bg)"><b>Neoarchis<sup>D+B</sup></b><div><span>01 Work</span><span>02 Services</span><span>03 Process</span><span>04 Studio</span></div><span class="btn">Start a project</span></div>
+ <div class="hero" style="padding:40px 16px 0"><p class="mono ac">Sheet 01 / Home</p><h2 class="h1" style="margin-top:16px">We design it.<br>Then we build it.</h2>
+  <div class="frame"><span class="dim"></span><span class="tick" style="top:-34px;left:0">A</span><span class="tick" style="top:-34px;right:0">B</span><img src="../../assets/projects/ac-workspace.webp" alt=""></div></div>
+ <div class="tb" style="margin:0 16px"><div><span class="mono mut">Project</span><b>Design + Build studio for workplaces, commercial spaces and homes</b></div><div><span class="mono mut">Disciplines</span><b>04</b></div><div><span class="mono mut">Contracts</span><b>01</b></div><div><span class="mono mut">Location</span><b>Indore, India</b></div></div>
+ <div class="pad" style="padding:70px 16px"><div class="g12"><p class="mono ac" style="grid-column:1/3">02 Statement</p><p class="h2" style="grid-column:3/13">Most studios hand you a drawing and walk away. <span class="ac">We build it.</span></p></div></div>
+</div></div></section>
+
+<!-- C4 -->
+<section class="dir" id="c4"><div class="lab"><div><h2>C4 · Night<small>Dark mode of the same system</small></h2>
+<p>Same type and grid, inverted: near-black, warm off-white type and a lighter terracotta. Most dramatic with the American Chase night photography, which is all shot with warm lights on.</p></div>
+<div class="sw"><div><i style="background:#0f0f0e"></i><span>Night<br>#0F0F0E</span></div><div><i style="background:#efede8"></i><span>Chalk<br>#EFEDE8</span></div><div><i style="background:#e0794f"></i><span>Ember<br>#E0794F</span></div><div><i style="background:#2a2926"></i><span>Graphite<br>#2A2926</span></div></div></div>
+<div class="fr c4">
+ <div class="hero"><div class="nav"><b>Neoarchis<sup>D+B</sup></b><div><span>Work</span><span>Services</span><span>Studio</span></div><span class="btn">Start a project</span></div>
+  <div class="im"><img src="../../assets/projects/ac-amphitheatre.webp" alt=""></div>
+  <div class="in"><h2 class="h1">Design.<br><span class="ac">Build.</span></h2><div style="display:flex;justify-content:space-between;gap:20px;margin-top:24px;flex-wrap:wrap"><p class="p">One studio for workplaces, commercial spaces, hospitality and homes.</p><span class="mono mut">Scroll ↓</span></div></div></div>
+ <div class="pad ln"><div class="cards"><div><img src="../../assets/projects/ac-reception.webp" alt=""><small class="mono">Commercial</small><h5>Reception & arrival</h5></div><div><img src="../../assets/projects/ac-boardroom.webp" alt=""><small class="mono">Workplace</small><h5>Boardroom</h5></div><div><img src="../../assets/projects/ac-cafe-lounge.webp" alt=""><small class="mono">Breakout</small><h5>Café & lounge</h5></div><div><img src="../../assets/projects/ac-cabin.webp" alt=""><small class="mono">Workplace</small><h5>Director's cabin</h5></div></div></div>
+</div></section>
+</body></html>
